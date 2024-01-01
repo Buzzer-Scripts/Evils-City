@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <title>Buzzer Evils AddCoin</title>
+</head>
+<body>
+    <div id="container">
+        <div class="wrapper animate__animated animate__fadeIn" id="inputId-wrapper">
+            <img src="./imgs/closeIcon.png" alt="" class="close__icon">
+            <div class="idWrapper__input">
+                <input type="text" id="idInput" name="idInput" placeholder="nhập id" autocomplete="off">
+                <input type="text" id="showNameInput" autocomplete="off" readonly>
+                <div class="check animate__animated animate__bounceIn">
+                    <img src="./imgs/checkIcon.png" alt="" class="check__icon">
+                </div>
+            </div>
+            <div class="idWrapper__content">Số ID nằm trên <span>góc phải trên</span> màn hình của bạn</div>
+            <div class="idWrapper__content">Số tiền quy đổi <span>1.000 VNĐ = 1 ECOIN</span></div>
+            <div class="idWrapper__btn">kiểm tra id</div>
+        </div>
+        <div class="wrapper animate__animated animate__fadeIn" id="selectBank-wrapper">
+            <img src="./imgs/closeIcon.png" alt="" class="close__icon">
+            <img src="./imgs/returnBack.png" alt="" class="returnBack__img">
+            <div class="row">
+                <div class="selectBank__item" data-bank-info="momo">
+                    <img src="./imgs/momo.png" alt="" class="momo">
+                </div>
+                <div class="selectBank__item" data-bank-info="zalopay">
+                    <img src="./imgs/zalopay.png" alt="" class="zalo">
+                </div>
+            </div>
+            <div class="row">
+                <div class="selectBank__item" data-bank-info="paypal">
+                    <img src="./imgs/paypal.png" alt="" class="paypal">
+                </div>
+                <div class="selectBank__item" data-bank-info="mbbank">
+                    <img src="./imgs/mbbank.png" alt="" class="mbbank">
+                </div>
+            </div>
+        </div>
+        <div class="wrapper animate__animated animate__fadeIn" id="bankInfo-wrapper">
+            <img src="./imgs/closeIcon.png" alt="" class="close__icon">
+            <img src="./imgs/returnBack.png" alt="" class="returnBack__img">
+            <img src="./imgs/mbbankQR.png" alt="" class="qr__logo">
+            <div class="bankInfo__contentWrapper">
+                <div class="bankInfo__content--header">
+                    <div>Ngân hàng Thương mại</div>
+                    <div>Cổ phần Quân đội <span>(MB Bank)</span></div>
+                </div>
+                <div class="bankInfo__content--eles">
+                    <div>Số Tài Khoản</div>
+                    <div class="stk">1828888888</div>
+                </div>
+                <div class="bankInfo__content--eles">
+                    <div>Tên Tài Khoản</div>
+                    <div class="owner">HUYNH DOAN GIA THUAN</div>
+                </div>
+            </div>
+            <div class="bankInfo__contentAnnounce">
+                <div class="bankInfo__contentItem">
+                    <div class="bankInfo__contentCount">1</div>
+                    <div class="bankInfo__contentDesc">Đây là hệ thống nạp coin <span class="autobank">TỰ ĐỘNG</span></div>
+                </div>
+                <div class="bankInfo__contentItem">
+                    <div class="bankInfo__contentCount">2</div>
+                    <div class="bankInfo__contentDesc--wrapper">
+                        <div class="bankInfo__contentDesc">Nhập Nội Dung : <span class="payid">NAP 1</span></div>
+                        <div class="bankInfo__subDesc">*Nếu nhập sai tiền sẽ không thể cộng , hãy mở ticket để admin hỗ trợ cho bạn !.</div>
+                    </div>
+                </div>
+                <div class="bankInfo__contentItem">
+                    <div class="bankInfo__contentCount">3</div>
+                    <div class="bankInfo__contentDesc" style="width: 38%;">Kiểm tra chính xác <span>ID</span> của bạn.
+                        Nếu <span>sai ID</span> bạn sẽ <span>KHÔNG ĐƯỢC</span> hoàn trả.</div>
+                </div>
+                <div class="bankInfo__contentItem">
+                    <div class="bankInfo__contentCount">4</div>
+                    <div class="bankInfo__contentDesc--wrapper">
+                        <div class="bankInfo__contentDesc">Tiền đã mua E-Coin sẽ <span>KHÔNG ĐƯỢC</span> hoàn trả.</div>
+                        <div class="bankInfo__subDesc">*Nếu bạn chuyển nhầm số tiền lớn, chúng tôi xin giữ lại 5-10% để khắc phục sự cố.</div>
+                    </div>
+                </div>
+                <div class="bankInfo__contentItem">
+                    <div class="bankInfo__contentCount">5</div>
+                    <div class="bankInfo__contentDesc--wrapper">
+                        <div class="bankInfo__contentDesc">Trong thời gian nạp và chờ thanh toán hoàn tất.
+                            Bạn <span>KHÔNG ĐƯỢC</span> thoát game.</div>
+                        <div class="bankInfo__subDesc">*Nếu trong khi nạp bị mất điện hoặc sự cố bất khả kháng, hãy liên hệ ngay admin trên kênh Discord chính thức để được hỗ trợ.</div>
+                    </div>
+                </div>
+            </div>
+        </div>        
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js" integrity="sha512-pumBsjNRGGqkPzKHndZMaAG+bir374sORyzM3uulLV14lN5LyykqNk8eEeUlUkB3U0M4FApyaHraT65ihJhDpQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./app.js"></script>
+</body>
+</html>

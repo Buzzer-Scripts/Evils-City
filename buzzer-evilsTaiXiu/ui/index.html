@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Buzzer Evils Tài Xỉu</title>
+</head>
+<body>
+    <div id="container">
+        <div class="wrapper">
+            <div class="circle__wrapper">
+                <svg viewBox='0 0 100 100' class="rotating-circle">
+                    <circle cx='50' cy='50' r='45' id='color1'/>
+                    <circle cx='50' cy='50' r='45' id='color2'/>
+                    <circle cx='50' cy='50' r='45' id='color3'/>
+                </svg>              
+            </div>
+            <!-- <div class="circle"></div>             -->
+            <img src="./imgs/tutorialBtn.png" alt="" class="tutorialBtn">
+            <img src="./imgs/chatBtn.png" alt="" class="chatBtn">
+            <div class="taiXiu__id">#240198</div>
+            <div class="count__wrapper">
+                <img src="./imgs/6.png" alt="" class="count__content" data-digit="1">
+                <img src="./imgs/0.png" alt="" class="count__content" data-digit="2">
+            </div>
+            <div class="taiXiu__showResult--wrapper" style="display: none;">
+                <div class="taiXiu__showDice--wrapper">
+                    <div class="row">
+                        <img src="./imgs/xucXac1.png" alt="" data-dice="1" class="dice__img">
+                        <img src="./imgs/xucXac2.png" alt="" data-dice="2" class="dice__img" style="margin-left: -2.15vw;">
+                    </div>
+                    <img src="./imgs/xucXac6.png" alt="6" data-dice="" class="dice__img">
+                </div>
+            </div>
+            <div class="diaChe__wrapper" style="display: none;">
+                <img src="./imgs/diaCheWrapper.png" alt="" class="diaChe__img animate__animated">
+            </div>
+            <div class="taiXiu__left--wrapper">
+                <img src="./imgs/taiCuocBtn.png" alt="" class="taiXiuCuoc__btn" id="taiCuocBtn">
+                <div class="taiXiu__leftBody">
+                    <div class="taiXiu__leftPer--betWrapper">
+                        <div class="taiXiu__leftPer--betContent" id="taiTotalPlayersBet">0</div>
+                        <img src="./imgs/userIcon.png" alt="" class="user__icon">
+                    </div>
+                    <div class="taiXiu__leftHeader--content">tài</div>
+                    <div class="taiXiu__leftTotal--bet">0</div>
+                    <div class="taiXiu__leftYourChoice--wrapper">
+                        <img src="./imgs/leftArrow.png" alt="" class="arrow__icon">
+                        <div class="taiXiu__leftYourChoice--content">0</div>
+                        <img src="./imgs/rightArrow.png" alt="" class="arrow__icon">
+                    </div>
+                </div>
+            </div>
+            <div class="taiXiu__center--wrapper">
+                <div class="taiXiu__showCau--historyWrapper">
+                    <div class="taiXiu__showCau--item xiu"></div>
+                    <div class="taiXiu__showCau--item xiu"></div>
+                    <div class="taiXiu__showCau--item tai"></div>
+                    <div class="taiXiu__showCau--item tai"></div>
+                    <div class="taiXiu__showCau--item xiu"></div>
+                    <div class="taiXiu__showCau--item xiu"></div>
+                    <div class="taiXiu__showCau--item tai"></div>
+                    <div class="taiXiu__showCau--item xiu"></div>
+                    <div class="taiXiu__showCau--item tai"></div>
+                    <div class="taiXiu__showCau--item xiu"></div>
+                    <div class="taiXiu__showCau--item tai"></div>
+                    <div class="taiXiu__showCau--item tai"></div>
+                    <div class="taiXiu__showCau--item xiu"></div>
+                    <div class="taiXiu__showCau--item tai"></div>
+                    <div class="taiXiu__showCau--item tai"></div>
+                    <div class="taiXiu__showCau--item tai"></div>
+                </div>
+                <div class="taiXiu__showMd5--wrapper">
+                    <div class="taiXiu__showMd5--content">chuỗi md5</div>
+                    <div class="taiXiu__showMd5--serialNum">safn82473587fkm342956983jf9843574392579</div>
+                    <div class="copy__btn">copy</div>
+                </div>
+                <div class="taiXiu__showOption--wrapper" id="taiOptionWrapper" style="display: none;">
+                    <div class="taiXiu__showBet--priceWrapper animate__animated">
+                        <div class="taiXiu__showBet--item" data-bet="1000">1k</div>
+                        <div class="taiXiu__showBet--item" data-bet="10000">10k</div>
+                        <div class="taiXiu__showBet--item" data-bet="50000">50k</div>
+                        <div class="taiXiu__showBet--item" data-bet="100000">100k</div>
+                        <div class="taiXiu__showBet--item" data-bet="500000">500k</div>
+                        <div class="taiXiu__showBet--item" data-bet="1000000">1m</div>
+                        <div class="taiXiu__showBet--item" data-bet="5000000">5m</div>
+                        <div class="taiXiu__showBet--item" data-bet="10000000">10m</div>
+                        <div class="taiXiu__showBet--item" data-bet="50000000">50m</div>
+                    </div>
+                    <div class="taiXiu__showBet--btnWrapper animate__animated">
+                        <img src="./imgs/x2Button.png" alt="" class="betEles__btn doubleBet__btn">
+                        <img src="./imgs/datCuocBtn.png" alt="" class="bet__btn">
+                        <img src="./imgs/huyBtn.png" alt="" class="betEles__btn cancel__btn">
+                    </div>
+                </div>
+                <div class="taiXiu__showOption--wrapper" id="xiuOptionWrapper" style="display: none;">
+                    <div class="taiXiu__showBet--priceWrapper animate__animated">
+                        <div class="taiXiu__showBet--item" data-bet="1000">1k</div>
+                        <div class="taiXiu__showBet--item" data-bet="10000">10k</div>
+                        <div class="taiXiu__showBet--item" data-bet="50000">50k</div>
+                        <div class="taiXiu__showBet--item" data-bet="100000">100k</div>
+                        <div class="taiXiu__showBet--item" data-bet="500000">500k</div>
+                        <div class="taiXiu__showBet--item" data-bet="1000000">1m</div>
+                        <div class="taiXiu__showBet--item" data-bet="5000000">5m</div>
+                        <div class="taiXiu__showBet--item" data-bet="10000000">10m</div>
+                        <div class="taiXiu__showBet--item" data-bet="50000000">50m</div>
+                    </div>
+                    <div class="taiXiu__showBet--btnWrapper animate__animated">
+                        <img src="./imgs/x2Button.png" alt="" class="betEles__btn doubleBet__btn">
+                        <img src="./imgs/datCuocBtn.png" alt="" class="bet__btn">
+                        <img src="./imgs/huyBtn.png" alt="" class="betEles__btn cancel__btn">
+                    </div>
+                </div>
+            </div>
+            <div class="taiXiu__right--wrapper">
+                <img src="./imgs/xiuCuocBtn.png" alt="" class="taiXiuCuoc__btn" id="xiuCuocBtn">
+                <div class="taiXiu__rightBody">
+                    <div class="taiXiu__rightPer--betWrapper">
+                        <img src="./imgs/userIcon.png" alt="" class="user__icon">
+                        <div class="taiXiu__rightPer--betContent" id="xiuTotalPlayersBet">0</div>
+                    </div>
+                    <img src="./imgs/xiuContent.png" alt="" class="xiuContent">
+                    <div class="taiXiu__rightHeader--content">xiu</div>
+                    <div class="taiXiu__rightTotal--bet">0</div>
+                    <div class="taiXiu__rightYourChoice--wrapper">
+                        <img src="./imgs/leftArrow.png" alt="" class="arrow__icon">
+                        <div class="taiXiu__rightYourChoice--content">0</div>
+                        <img src="./imgs/rightArrow.png" alt="" class="arrow__icon">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="box__wrapper" id="chatBox" style="display: none;">
+            <div class="chatBox__header">chat box</div>
+            <div class="chatBox__list">
+                <div class="chatBox__list--item">
+                    <div class="chatBox__user--name"><span class="user__id">[241]</span> hello:</div>
+                    <div class="chatBox__user--content">Lorem ipsum dolor</div>
+                </div>
+                <div class="chatBox__list--item">
+                    <div class="chatBox__user--name"><span class="user__id">[241]</span> hello:</div>
+                    <div class="chatBox__user--content">Lorem ipsum dolor </div>
+                </div>
+                <div class="chatBox__list--item">
+                    <div class="chatBox__user--name"><span class="user__id">[241]</span> hello:</div>
+                    <div class="chatBox__user--content">Lorem ipsum dolor </div>
+                </div>
+                <div class="chatBox__list--item">
+                    <div class="chatBox__user--name"><span class="user__id">[241]</span> hello:</div>
+                    <div class="chatBox__user--content">Lorem ipsum dolor </div>
+                </div>
+                <div class="chatBox__list--item">
+                    <div class="chatBox__user--name"><span class="user__id">[241]</span> hello:</div>
+                    <div class="chatBox__user--content">Lorem ipsum dolor </div>
+                </div>
+                <div class="chatBox__list--item">
+                    <div class="chatBox__user--name"><span class="user__id">[241]</span> hello:</div>
+                    <div class="chatBox__user--content">Lorem ipsum dolor </div>
+                </div>
+                <div class="chatBox__list--item">
+                    <div class="chatBox__user--name"><span class="user__id">[241]</span> hello:</div>
+                    <div class="chatBox__user--content">Lorem ipsum dolor </div>
+                </div>
+            </div>
+            <div class="chatBox__input--wrapper">
+                <img src="./imgs/emojiIcon.png" alt="" class="emoji__icon">
+                <input type="text" autocomplete="off" name="userInput" id="userInput">
+                <div class="chatBox__input--btn">
+                    <img src="./imgs/sendMessageIcon.png" alt="" class="send__icon">
+                    <div class="chatBox__input--content">gửi</div>
+                </div>
+            </div>
+        </div>
+        <div class="box__wrapper" id="tutorialBox" style="display: none;">
+            <div class="tutorialBox__header">giới thiệu</div>
+            <div class="bar"></div>
+            <div class="tutorialBox__body">
+                <div class="tutorialBox__content--item">Là thể loại Tài xỉu không cân cửa, sử dụng thuật toán MD5 với ưu điểm:</div>
+                <div class="tutorialBox__content--item">- Kết quả xí ngầu được tung ra trước khi phiên mới bắt đầu.</div>
+                <div class="tutorialBox__content--item">- Sử dụng hệ thống đối chiếu của bên thứ 3 để xác minh kết quả.</div>
+            </div>
+            <div class="tutorialBox__link">Giới thiệu và hướng dẫn kiểm tra kết quả MD5</div>
+        </div>
+        <div class="chungThucMd5__wrapper animate__animated" style="display: none;">
+            <div class="chungThucMd5__left--wrapper">
+                <div class="chungThucMd5__header--content">md5 là gì?</div>
+                <div class="chungThucMd5__body--content">MD5 (Message-Digest alogorithm 5) là công nghệ của bên thứ ba giúp người chơi <span>TƯ XÁC MINH</span> kết quả chơi Tài Xỉu.</div>
+                <div class="chungThucMd5__body--content">Kết quả có trước khi đặc cược, người chơi kiểm tra tính minh bạch dựa vào <span>CHUỖI MD5</span> và <span>CHUỖI KẾT QUẢ</span>.</div>
+            </div>
+            <div class="chungThucMd5__right--wrapper">
+                <img src="./imgs/returnBack.png" alt="" class="return__icon">
+                <div class="chungThucMd5__header--content">HƯỚNG DẪN KIỂM TRA</div>
+                <img src="./imgs/chuoiMD5Preview.png" alt="" class="preview__chungThucMd5">
+                <div class="chungThucMd5__right--list">
+                    <div class="chungThucMd5__rightList--item">
+                        <div class="chungThucMd5__rightList--stepContent">Bước 1</div>
+                        <div class="chungThucMd5__rightList--itemContent">Copy <span>CHUỖI MD5</span> khi đang úp bát.</div>
+                    </div>
+                    <div class="chungThucMd5__rightList--item">
+                        <div class="chungThucMd5__rightList--stepContent">Bước 2</div>
+                        <div class="chungThucMd5__rightList--itemContent">Copy <span>CHUỖI KẾT QUẢ</span> khi bát vừa mở.</div>
+                    </div>
+                    <div class="chungThucMd5__rightList--item">
+                        <div class="chungThucMd5__rightList--stepContent" style="margin-bottom: 2.6vh;">Bước 3</div>
+                        <div class="chungThucMd5__rightList--itemContent">Truy cập website: <span style="color: #00D6F3;">https://md5.service</span> và dán <span>CHUỖI KẾT QUẢ</span> vào ô MD5 và nhấn: <span style="color: #00D6F3;">“hash, darling hash!”</span>.</div>
+                    </div>
+                    <div class="chungThucMd5__rightList--item">
+                        <div class="chungThucMd5__rightList--stepContent">Bước 4</div>
+                        <div class="chungThucMd5__rightList--itemContent">So sánh <span>CHUỖI MD5</span> checksum và <span>CHUỖI MD5</span> ở <span style="color: #00D6F3;">BƯỚC 1</span>.</div>
+                    </div>
+                </div>
+                <div class="chungThucMd5__right--footer">Nếu trùng khớp có nghĩa kết quả ván đấu không thay đổi so với trước khi mở bát.</div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js" integrity="sha512-3gJwYpMe3QewGELv8k/BX9vcqhryRdzRMxVfq6ngyWXwo03GFEzjsUm8Q7RZcHPHksttq7/GFoxjCVUjkjvPdw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js" integrity="sha512-57oZ/vW8ANMjR/KQ6Be9v/+/h6bq9/l3f0Oc7vn6qMqyhvPd1cvKBRWWpzu0QoneImqr2SkmO4MSqU+RpHom3Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./app.js"></script>
+</body>
+</html>

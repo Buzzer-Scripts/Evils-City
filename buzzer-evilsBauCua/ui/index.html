@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Buzzer Evils Bầu Cua</title>
+</head>
+<body>
+    <div id="container">
+        <div class="wrapper">
+            <img src="./imgs/closeIcon.png" alt="" class="close__icon">
+            <div class="circle__wrapper">
+                <svg viewBox='0 0 100 100' class="rotating-circle">
+                    <circle cx='50' cy='50' r='45' id='color1'/>
+                    <circle cx='50' cy='50' r='45' id='color2'/>
+                    <circle cx='50' cy='50' r='45' id='color3'/>
+                </svg>              
+            </div>
+            <div class="count__wrapper">
+                <img src="./imgs/6.png" alt="" class="count__content" data-digit="1">
+                <img src="./imgs/0.png" alt="" class="count__content" data-digit="2">
+            </div>
+            <div class="bauCua__showBet--btnWrapper">
+                <img src="./imgs/betAgainBtn.png" alt="" class="betEles__btn betAgain__btn">
+                <img src="./imgs/datCuocBtn.png" alt="" class="bet__btn">
+                <img src="./imgs/huyBtn.png" alt="" class="betEles__btn cancel__btn">
+            </div>
+            <div class="bauCua__showResult--wrapper" style="display: none;">
+                <div class="bauCua__showDice--wrapper">
+                    <div class="row">
+                        <img src="./imgs/ho.png" alt="" data-dice="ho" class="dice__img">
+                        <img src="./imgs/voi.png" alt="" data-dice="voi" class="dice__img">
+                    </div>
+                    <img src="./imgs/rua.png" alt="" data-dice="rua" class="dice__img">
+                </div>
+            </div>
+            <div class="bauCua__left--wrapper">
+                <div class="bauCua__row">
+                    <div class="bauCua__item" id="ho" data-bau="ho">
+                        <div class="bauCua__item--betWrapper">
+                            <img src="./imgs/userIcon.png" alt="" class="user__icon">
+                            <div class="bauCua__item--betContent">0</div>
+                        </div>
+                        <div class="bauCua__img ho"></div>
+                        <div class="bauCua__totalBet">
+                            <div class="bauCua__totalBet--content">0</div>
+                        </div>
+                    </div>
+                    <div class="bauCua__item" id="caMap" data-bau="caMap">
+                        <div class="bauCua__item--betWrapper">
+                            <img src="./imgs/userIcon.png" alt="" class="user__icon">
+                            <div class="bauCua__item--betContent">0</div>
+                        </div>
+                        <div class="bauCua__img caMap"></div>
+                        <div class="bauCua__totalBet">
+                            <div class="bauCua__totalBet--content">0</div>
+                        </div>
+                    </div>
+                    <div class="bauCua__item" id="teGiac" data-bau="teGiac">
+                        <div class="bauCua__item--betWrapper">
+                            <img src="./imgs/userIcon.png" alt="" class="user__icon">
+                            <div class="bauCua__item--betContent">0</div>
+                        </div>
+                        <div class="bauCua__img teGiac"></div>
+                        <div class="bauCua__totalBet">
+                            <div class="bauCua__totalBet--content">0</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bauCua__row">
+                    <div class="bauCua__item" id="soi" data-bau="soi">
+                        <div class="bauCua__item--betWrapper">
+                            <img src="./imgs/userIcon.png" alt="" class="user__icon">
+                            <div class="bauCua__item--betContent">0</div>
+                        </div>
+                        <div class="bauCua__img soi"></div>
+                        <div class="bauCua__totalBet">
+                            <div class="bauCua__totalBet--content">0</div>
+                        </div>
+                    </div>
+                    <div class="bauCua__item" id="rua" data-bau="rua">
+                        <div class="bauCua__item--betWrapper">
+                            <img src="./imgs/userIcon.png" alt="" class="user__icon">
+                            <div class="bauCua__item--betContent">0</div>
+                        </div>
+                        <div class="bauCua__img rua"></div>
+                        <div class="bauCua__totalBet">
+                            <div class="bauCua__totalBet--content">0</div>
+                        </div>
+                    </div>
+                    <div class="bauCua__item" id="voi" data-bau="voi">
+                        <div class="bauCua__item--betWrapper">
+                            <img src="./imgs/userIcon.png" alt="" class="user__icon">
+                            <div class="bauCua__item--betContent">0</div>
+                        </div>
+                        <div class="bauCua__img voi"></div>
+                        <div class="bauCua__totalBet">
+                            <div class="bauCua__totalBet--content">0</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bauCua__right--wrapper">
+                <div class="bauCua__right--headerContent">lịch sử phiên</div>
+                <div class="bauCua__split"></div>
+                <div class="bauCua__history--list">
+
+                </div>
+            </div>
+            <div class="bauCua__showBet--wrapper">
+                <div class="bauCua__showBet--priceWrapper animate__animated">
+                    <div class="bauCua__showBet--item" data-bet="1000">1k</div>
+                    <div class="bauCua__showBet--item" data-bet="10000">10k</div>
+                    <div class="bauCua__showBet--item" data-bet="50000">50k</div>
+                    <div class="bauCua__showBet--item" data-bet="100000">100k</div>
+                    <div class="bauCua__showBet--item" data-bet="500000">500k</div>
+                    <div class="bauCua__showBet--item" data-bet="1000000">1m</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js" integrity="sha512-3gJwYpMe3QewGELv8k/BX9vcqhryRdzRMxVfq6ngyWXwo03GFEzjsUm8Q7RZcHPHksttq7/GFoxjCVUjkjvPdw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./app.js"></script>
+</body>
+</html>

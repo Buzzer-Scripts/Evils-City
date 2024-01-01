@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+    <script src="./functions.js" defer></script>
+    <title>Buzzer Custom Inventory</title>
+</head>
+<body>
+    <div id="container">
+        <div class="inventory__wrapper">
+            <div class="drop__btn"></div>
+            <img src="./imgs/close.png" alt="" class="close__icon" id="close-inventory">
+            <img src="./imgs/prop.png" class="inventory__header">
+            <div class="inventory">
+                <info type="information" id="itemInfo"></info>
+                <div class="inventory__fastSlot--wrapper">
+                    <div class="bar"></div>
+                    <div class="inventory__fastSlot">
+                        <div class="inventory__slot inventory__fastSlot--item fast__1" data-slot="1" data-item-type="">
+
+                        </div>
+                        <div class="inventory__slot inventory__fastSlot--item fast__2" data-slot="2" data-item-type="">
+
+                        </div>
+                        <div class="inventory__slot inventory__fastSlot--item fastSlot__inside fast__3" data-slot="3" data-item-type="">
+ 
+                        </div>
+                        <div class="inventory__slot inventory__fastSlot--item fast__4" data-slot="4" data-item-type="">
+  
+                        </div>
+                        <div class="inventory__slot inventory__fastSlot--item fast__5" data-slot="5" data-item-type="">
+     
+                        </div>
+                    </div>
+                    <div class="bar"></div>
+                </div>
+                <div class="inventory__user">
+                    <div class="inventory__user--header">
+                        <div class="inventory__user--text">balo</div>
+                        <div class="bar"></div>
+                        <div class="inventory__user--countWrap">
+                            <img src="./imgs/bagIcon.png" alt="" class="bag__icon">
+                            <p class="inventory__user--countText"><span class="inventory__user--count">80/</span><span class="inventory__user--max">129 Kg</span></p>
+                        </div>
+                    </div>
+                    <div class="inventory__user--list">
+                        <div class="row">
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                            <div class="inventory__slot inventory__user--item" data-slot="">
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="inventory__other">
+                    <div class="inventory__other--header">
+                        <div class="inventory__other--text"></div>
+                        <div class="bar"></div>
+                        <div class="inventory__other--countWrap">
+                            <img src="./imgs/bagIcon.png" alt="" class="bag__icon">
+                            <p class="inventory__other--countText"><span class="inventory__other--count">80/</span><span class="inventory__other--max">129 Kg</span></p>
+                        </div>  
+                    </div>
+                    <div class="inventory__other--list">
+                        <div class="row">
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                        </div>
+                        <div class="row">
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                        </div>
+                        <div class="row">
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                        </div>
+                        <div class="row">
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                        </div>
+                        <div class="row">
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                        </div>
+                        <div class="row">
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                            <div class="inventory__slot inventory__other--item" data-slot=""></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal__notify--wrapper">
+                    <div class="modal__notify--container animate__animated animate__fadeInDown">
+                        <h3>bạn có muốn xóa vật phẩm này không?</h3>
+                        <p class="item__name">1x bánh mì</p>
+                        <div class="item__img--wrapper">
+                            <img class="item__img" src="./imgs/items/water.png" alt="">
+                        </div>
+                        <div class="button__action--wrapper">
+                            <button class="btn__danger"></button>
+                            <button class="btn__success"></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal__action--wrapper" id="modalAction">
+                    <div class="modal__action--container animate__animated animate__fadeInDown">
+                        <h3>Nhập số lượng cần tách?</h3>
+                        <input type="number" min="1" max="10000" placeholder="Số lượng...">
+                        <div class="modal__btn--wrapper">
+                            <button class="btn__success"></button>
+                            <button class="btn__danger"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pkSung__wrapper" id="pkSungInfo">
+                <div class="pkSung__container animate__animated animate__fadeInLeft">
+                    <img src="./imgs/close.png" alt="" class="close__icon" id="close-pkSung">
+                    <div class="pkSung__inventory">
+                        <div class="pkSung__inventory--left">
+                            <div class="row">
+                                <div class="inventory__slot inventory__pkSung--item" data-slot=""></div>
+                                <div class="inventory__slot inventory__pkSung--item" data-slot=""></div>
+                            </div>
+                            <div class="row">
+                                <div class="inventory__slot inventory__pkSung--item" data-slot=""></div>
+                                <div class="inventory__slot inventory__pkSung--item" data-slot=""></div>
+                            </div>
+                            <div class="row">
+                                <div class="inventory__slot inventory__pkSung--item" data-slot=""></div>
+                                <div class="inventory__slot inventory__pkSung--item" data-slot=""></div>
+                            </div>
+                        </div>
+                        <div class="pkSung__inventory--right">
+                            <div class="row">
+                                <div class="inventory__slot inventory__pkSung--item" data-slot=""></div>
+                                <div class="inventory__slot inventory__pkSung--item" data-slot=""></div>
+                            </div>
+                            <div class="row">
+                                <div class="inventory__slot inventory__pkSung--item" data-slot=""></div>
+                                <div class="inventory__slot inventory__pkSung--item" data-slot=""></div>
+                            </div>
+                            <div class="row">
+                                <div class="inventory__slot inventory__pkSung--item" data-slot=""></div>
+                                <div class="inventory__slot inventory__pkSung--item" data-slot=""></div>
+                            </div>
+                        </div>
+                        <img src="./imgs/test3.png" alt="" class="weapon__preview">
+                        <div class="inventory__slot pkSung__equip--slot pkSung__equip--slot1" data-slot="" data-item-type="">
+                            <div class="image">
+                                <img src="" alt="" class="item item__image" data-item="">
+                            </div>
+                        </div>
+                        <div class="inventory__slot pkSung__equip--slot pkSung__equip--slot2" data-slot="">
+                            <div class="image">
+                                <img src="" alt="" class="item item__image" data-item="">
+                            </div>
+                        </div>
+                        <div class="inventory__slot pkSung__equip--slot pkSung__equip--slot3" data-slot="">
+                            <div class="image">
+                                <img src="" alt="" class="item item__image" data-item="">
+                            </div>
+                        </div>
+                        <div class="inventory__slot pkSung__equip--slot pkSung__equip--slot4" data-slot="">
+                            <div class="image">
+                                <img src="" alt="" class="item item__image" data-item="">
+                            </div>
+                        </div>
+                        <div class="inventory__slot pkSung__equip--slot pkSung__equip--slot5" data-slot="">
+                            <div class="image">
+                                <img src="" alt="" class="item item__image" data-item="">
+                            </div>
+                        </div>
+                        <div class="inventory__slot pkSung__equip--slot weapon__equip pkSung__equip--slot6" data-slot="">
+                            <div class="image">
+                                <img src="" alt="" class="item item__image" data-item="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pkSung__btn"></div>
+            <div class="other__action">
+                <div class="other__btn shop__btn"></div>
+                <div class="other__btn chetao__btn"></div>
+            </div>
+        </div>
+    </div>
+    <div class="inventory__fastSlot--outWrapper" id="fastSlot-outside">
+        <div class="inventory__fastSlot animate__animated animate__bounceInUp">
+            <div class="fastSlot__outside--item fastSlot__index1">
+                <img src="" alt="" class="item item__image">
+            </div>
+            <div class="fastSlot__outside--item fastSlot__index2">
+                <img src="" alt="" class="item item__image">
+            </div>
+            <div class="fastSlot__outside--item fastSlot__index3">
+                <img src="" alt="" class="item item__image">
+            </div>
+            <div class="fastSlot__outside--item fastSlot__index4">
+                <img src="" alt="" class="item item__image">
+            </div>
+            <div class="fastSlot__outside--item fastSlot__index5">
+                <img src="" alt="" class="item item__image">
+            </div>
+        </div>
+    </div>
+    <div class="inventory__notify--wrapper" id="inventory-notify">
+        <!-- <div class="inventory__slot inventory__notify--item weapons__item" data-slot="" data-item-type="">
+            <div class="inventory__item--badge item__success">Xóa</div>
+            <img src="./imgs/items/bread.png" alt="" class="item item__image" data-items="">
+            <div class="inventory__info">
+                <div class="inventory__item--name">Bánh Mì</div>
+                <div class="inventory__item--count">x15</div>
+            </div>
+        </div> -->
+        <!-- <div class="inventory__slot inventory__notify--item weapons__item" data-slot="" data-item-type="">
+            <div class="inventory__item--badge item__success">Sử Dụng</div>
+            <img src="./imgs/items/bread.png" alt="" class="item item__image" data-items="">
+            <div class="inventory__info">
+                <div class="inventory__item--name">Bánh Mì</div>
+                <div class="inventory__item--count">x15</div>
+            </div>
+        </div>
+        <div class="inventory__slot inventory__notify--item has__item" data-slot="" data-item-type="">
+            <div class="inventory__item--badge item__info">Thêm</div>
+            <img src="./imgs/items/bread.png" alt="" class="item item__image" data-items="">
+            <div class="inventory__info">
+                <div class="inventory__item--name">Bánh Mì</div>
+                <div class="inventory__item--count">x15</div>
+            </div>
+        </div> -->
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js" integrity="sha512-pumBsjNRGGqkPzKHndZMaAG+bir374sORyzM3uulLV14lN5LyykqNk8eEeUlUkB3U0M4FApyaHraT65ihJhDpQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js" integrity="sha512-57oZ/vW8ANMjR/KQ6Be9v/+/h6bq9/l3f0Oc7vn6qMqyhvPd1cvKBRWWpzu0QoneImqr2SkmO4MSqU+RpHom3Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+</html>

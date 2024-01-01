@@ -1,0 +1,964 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed&display=swap');
+@import url('./animate.css');
+
+* {
+    -webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+:root {
+    --main-font-transform: uppercase;
+    --main-light-font: 400;
+    --main-bold-font: 700;
+    --main-white-color: #FFFFFF;
+    --main-normal-style: normal;
+    --main-shadow-font: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    --main-box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    --overlay-multiplier: 1;
+}
+
+html {
+    font-size: 62.5%;
+    display: none;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+#container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    top: 0;
+    left: 0;
+    background: url("./imgs/bg.png") center center no-repeat;
+    background-size: 100% 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+.inventory__wrapper {
+    width: 90.5vw;
+    height: 86vh;
+    background: url("./imgs/wrapper.png") center center no-repeat;
+    background-size: 100% 100%;
+    position: relative;
+}
+
+.drop__btn {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 4.8vw;
+    height: 18.6vh;
+    background: url("./imgs/drop.png") center center no-repeat;
+    background-size: 100% 100%;
+    transition: .25s ease;
+}
+
+.drop__btn:hover {
+    background: url("./imgs/dropHover.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.inventory {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2.9vw;
+}
+
+.inventory__header {
+    position: absolute;
+    top: 9%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 3.3vh;
+    width: 13vw;
+}
+
+.close__icon {
+    position: absolute;
+    top: 4.22vh;
+    right: 8.22vw;
+    height: 4.5vh;
+    opacity: .6;
+    transition: .25s ease;
+    cursor: pointer;
+}
+
+.close__icon:hover {
+    opacity: 1;
+    transform: scale(1.06);
+}
+
+.inventory__fastSlot--wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1.5vh;
+    height: 100%;
+    margin-top: -4.3vh;
+}
+
+.inventory__fastSlot {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: .725vh;
+}
+
+.bar {
+    width: .15vw;
+    height: 5.5vh;
+    background-color: rgba(0, 214, 243, .6);
+}
+
+.inventory__fastSlot--item,
+.fastSlot__outside--item {
+    width: 6vw;
+    height: 10.5vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: .25s ease;
+}
+
+.fastSlot__outside--item.fastSlot__index1 {
+    background: url("./imgs/fastSlotItem.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.fastSlot__outside--item.fastSlot__index2 {
+    background: url("./imgs/fastSlotItem2.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.fastSlot__outside--item.fastSlot__index3 {
+    background: url("./imgs/fastSlotItem3.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.fastSlot__outside--item.fastSlot__index4 {
+    background: url("./imgs/fastSlotItem4.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.fastSlot__outside--item.fastSlot__index5 {
+    background: url("./imgs/fastSlotItem5.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.inventory__fastSlot--item .inventory__info {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.inventory__fastSlot--item.fast__1 {
+    background: url("./imgs/fastSlotItem.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.inventory__fastSlot--item.fast__2 {
+    background: url("./imgs/fastSlotItem2.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.inventory__fastSlot--item.fast__3 {
+    background: url("./imgs/fastSlotItem3.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.inventory__fastSlot--item.fast__4 {
+    background: url("./imgs/fastSlotItem4.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.inventory__fastSlot--item.fast__5 {
+    background: url("./imgs/fastSlotItem5.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.inventory__user,
+.inventory__other {
+    width: 32vw;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: -4.6vh;
+}
+
+.bag__icon {
+    height: 2vh;
+}
+
+.inventory__user--header,
+.inventory__other--header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 1.6vw;
+}
+
+.inventory__user--header .bar,
+.inventory__other--header .bar {
+    min-width: 60%;
+    height: .15vw;
+}
+
+.inventory__user--header .inventory__user--text,
+.inventory__other--header .inventory__other--text {
+    font-size: 1.8vh;
+    font-weight: var(--main-bold-font);
+    text-transform: var(--main-font-transform);
+    background: linear-gradient(180deg, #FAFF00 0%, #759105 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+}
+
+.inventory__user--countWrap,
+.inventory__other--countWrap {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: .65vw;
+}
+
+.inventory__user--count,
+.inventory__other--count {
+    font-size: 1.8vh;
+    color: #FFFFFF;
+    font-weight: var(--main-bold-font);
+}
+
+.inventory__user--max,
+.inventory__other--max {
+    font-weight: var(--main-bold-font);
+    font-size: 1.8vh;
+    color: rgba(255, 255, 255, .24);
+}
+
+.inventory__user--list,
+.inventory__other--list {
+    width: 100%;
+    height: 61.75%;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.inventory__user--list::-webkit-scrollbar,
+.inventory__other--list::-webkit-scrollbar {
+    display: none;
+}
+
+.row {
+    width: 100%;
+    height: 9.5vh;
+    display: flex;
+    align-items: center;
+    gap: .75vw;
+    margin-bottom: 1.4vh;
+}
+
+.inventory__user--item,
+.inventory__other--item,
+.inventory__pkSung--item,
+.inventory__notify--item {
+    width: 5.5vw;
+    height: 100%;
+    background: url("./imgs/invenItem.png") center center no-repeat;
+    background-size: 100% 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: .25s ease;
+    position: relative;
+}
+
+.inventory__user--item:hover,
+.inventory__other--item:hover,
+.inventory__pkSung--item:hover {
+    background: url("./imgs/invenItemHover.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.inventory__user--item.weapons__item,
+.inventory__other--item.weapons__item {
+    background: url("./imgs/invenItemWeapons.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.inventory__user--item.weapons__item:hover,
+.inventory__other--item.weapons__item:hover {
+    background: url("./imgs/invenItemWeaponsHover.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.inventory__user--item.has__item,
+.inventory__other--item.has__item,
+.inventory__notify--item.has__item {
+    background: url("./imgs/invenItemProd.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.inventory__user--item.has__item:hover,
+.inventory__other--item.has__item:hover {
+    background: url("./imgs/invenItemProdHover.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.inventory__info {
+    position: absolute;
+    bottom: .86vh;
+    width: 100%;
+    padding: 0 .5vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.inventory__info * {
+    font-size: 1.25vh;
+    color: var(--main-white-color);
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.inventory__info .inventory__item--name {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 65%;
+}
+
+/* .inventory__fastSlot--info {
+    position: absolute;
+    bottom: .86vh;
+    width: 100%;
+    padding: 0 .5vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.inventory__fastSlot--info * {
+    font-size: 1.25vh;
+    color: var(--main-white-color);
+    font-weight: 500;
+    text-transform: capitalize;
+} */
+
+.item__image {
+    height: 5vh;
+    max-height: 6vh;
+    min-height: 3.4vh;
+}
+
+.other__action {
+    position: absolute;
+    bottom: 7.8vh;
+    right: 13.65vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 30%;
+    height: 6vh;
+    z-index: 1;
+}
+
+.other__action .other__btn {
+    height: 100%;
+    width: 100%;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.other__action .other__btn:hover {
+    transform: scale(1.02);
+}
+
+.other__action .shop__btn {
+    width: 50%;
+    height: 15.5vh;
+    margin-left: 5vw;
+    background: url("./imgs/shopBtn.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.other__action .chetao__btn {
+    width: 40%;
+    height: 6vh;
+    background: url("./imgs/chetaoBtn.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.inventory info {
+    display: none;
+    position: absolute;
+    z-index: 2000;
+    width: 12vw;
+    height: 28vh;
+    background: url("./imgs/modalWrapper.png") center center no-repeat;
+    background-size: 100% 100%;
+    padding: .4vh 0;
+    overflow: hidden;
+    transition: .25s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.modal__header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1vw;
+}
+
+.modal__header .modal__item--name,
+.modal__header .modal__item--weightInfo .modal__item--weightCount,
+.modal__item--quality .modal__item--qualityContent .item__quality--content {
+    color: var(--main-white-color);
+    text-transform: capitalize;
+    font-size: 1.6vh;
+    font-weight: 500;
+}
+
+.modal__header .modal__item--weightInfo {
+    display: flex;
+    align-items: center;
+    gap: .45vw;
+}
+
+.modal__header .modal__item--weightInfo .bag__icon {
+    height: 1.4vh;
+}
+
+.modal__description {
+    color: #93CDD0;
+    font-size: 1.4vh;
+    margin-bottom: 3.5vh;
+    padding: 0 1vw;
+}
+
+.modal__img--wrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal__item--img {
+    min-height: 5vh;
+    max-height: 7vh;
+    height: 6vh;
+}
+
+.modal__item--quality .modal__item--qualityContent {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1vw;
+    margin-bottom: -.85vh;
+}
+
+.modal__item--quality .modal__item--qualityContent .item__quality--content {
+    color: var(--main-white-color);
+    font-size: 1.6vh;
+    font-weight: 500;
+}
+
+.modal__item--quality .modal__item--qualityProgress {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: .3vw;
+}
+
+.modal__item--quality .modal__item--qualityProgress .item__quality--item {
+    transform: rotate(23deg);
+    width: .28vw;
+    height: 2.25vh;
+    background: #646464;
+}
+
+.modal__item--quality .modal__item--qualityProgress .item__quality--item.active {
+    background: #00D6F3;
+}
+
+.modal__item--action {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    position: absolute;
+    bottom: .8vh;
+}
+
+.item__trans,
+.item__split {
+    color: #00D6F3;
+    font-size: 1.6vh;
+    font-weight: 500;
+    text-transform: capitalize;
+    width: 21.2%;
+    cursor: pointer;
+}
+
+.item__trans {
+    margin-left: .6vw;
+    padding-left: .5vw;
+}
+
+.item__split {
+    padding-left: .5vw;
+    margin-left: .6vw;
+}
+
+.item__use {
+    padding-left: 1.25vw;
+    width: 50%;
+    margin-left: .75vw;
+    font-size: 1.6vh;
+    font-weight: 600;
+    color: #033F51;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+
+.inventory__slot.inventory__dragging {
+    position: absolute;
+    z-index: 2000;
+    display: flex;
+    /* Để tạm thời đến khi nào fix được thì thôi  */
+    justify-content: center;
+    align-items: center;
+    width: 5.5vw !important;
+    height: 9.5vh !important;
+    aspect-ratio: auto 1 / 1; 
+    opacity: 0;
+}
+
+.inventory__fastSlot--item.inventory__dragging {
+    position: absolute;
+    z-index: 2000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+}
+
+.inventory__slot.on__dragging {
+    opacity: 0.3;
+}
+
+.modal__notify--wrapper,
+.pkSung__wrapper,
+.modal__action--wrapper {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 2000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.72);
+}
+
+.modal__notify--wrapper .modal__notify--container,
+.modal__action--wrapper .modal__action--container {
+    position: relative;
+    width: 35%;
+    height: 45%;
+    text-align: center;
+    background: url("./imgs/modalPopup.png") center center no-repeat;
+    background-size: 100% 100%;
+    box-shadow: 0 0 2vh rgba(0, 0, 0, 0.2);
+    padding-top: 9.6vh;
+    margin-top: -5vh;
+}
+
+.modal__action--wrapper .modal__action--container {
+    width: 28%;
+    height: 35%;
+    padding-top: 8vh;
+}
+
+.modal__notify--wrapper .modal__notify--container h3,
+.modal__action--wrapper .modal__action--container h3 {
+    font-size: 1.8vh;
+    line-height: 3vh;
+    font-weight: var(--main-bold-font);
+    color: #00D6F3;
+    text-transform: var(--main-font-transform);
+    margin-bottom: -.3vh;
+}
+
+.modal__action--wrapper .modal__action--container h3 {
+    margin-bottom: 1vh;
+}
+
+.modal__notify--container .item__name {
+    font-size: 1.6vh;
+    font-weight: var(--main-bold-font);
+    text-transform: capitalize;
+    color: var(--main-white-color);
+    margin-bottom: -1.3vh;
+}
+
+.modal__notify--container .item__img--wrapper {
+    width: 100%;
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: -.5vh;
+}
+
+.modal__notify--container .item__img {
+    max-width: 20%;
+    max-height: 80%;
+}
+
+.modal__notify--wrapper .button__action--wrapper,
+.modal__action--wrapper .modal__btn--wrapper {
+    width: 47%;
+    height: 11.5%;
+    margin-left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: .95vh;
+}
+
+.modal__action--wrapper .modal__btn--wrapper {
+    margin-top: 2.8vh;
+    width: 50%;
+    gap: .95vh;
+    height: 13.5%;
+}
+
+.modal__notify--wrapper .button__action--wrapper button,
+.modal__action--wrapper .modal__btn--wrapper button {
+    flex: initial;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    transition: .25s ease;
+}
+
+.modal__notify--wrapper .button__action--wrapper button:hover,
+.modal__action--wrapper .modal__btn--wrapper button:hover {
+    transform: scale(1.05);
+}
+
+.modal__notify--wrapper .button__action--wrapper button.btn__success,
+.modal__action--wrapper .modal__btn--wrapper button.btn__success {
+    background: url("./imgs/yesBtn.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.modal__notify--wrapper .button__action--wrapper button.btn__danger,
+.modal__action--wrapper .modal__btn--wrapper button.btn__danger {
+    background: url("./imgs/noBtn.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.pkSung__btn {
+    position: absolute;
+    top: 83.4%;
+    left: 28.83%;
+    width: 11vw;
+    height: 5.25vh;
+    background: url("./imgs/pkSungBtn.png") center center no-repeat;
+    background-size: 100% 100%;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.pkSung__btn.active:hover {
+    transform: scale(1.05);
+}
+
+.pkSung__btn.disabled:hover {
+    transform: none;
+}
+
+.pkSung__container {
+    position: relative;
+    width: 63vw;
+    height: 54vh;
+    background: url("./imgs/pkSungWrapper.png") center center no-repeat;
+    background-size: 100% 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.pkSung__container .close__icon {
+    position: absolute;
+    top: -1.8vh;
+    right: -1.15vw;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.pkSung__container .pkSung__inventory {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.pkSung__container .pkSung__inventory .pkSung__inventory--left {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.pkSung__container .pkSung__inventory .pkSung__inventory--left,
+.pkSung__container .pkSung__inventory .pkSung__inventory--right {
+    padding: 0 1.9vw;
+}
+
+.weapon__preview {
+    position: absolute;
+    top: 43.8%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-15deg);
+    height: 10vh;
+    max-height: 11vh;
+    min-height: 9vh;
+    transform-origin: center center;
+}
+
+.pkSung__equip--slot {
+    width: 6vw;
+    height: 10.5vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: .25s ease;
+    background: url("./imgs/equipSlots.png") center center no-repeat;
+    background-size: 100% 100%;
+    position: absolute;
+    z-index: 2000;
+}
+
+.image {
+    width: 60%;
+    height: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image .item__image {
+    height: 80%;
+    max-height: 90%;
+}
+
+.pkSung__equip--slot1 {
+    top: 45%;
+    left: 30.2%;
+    transform: translateX(-50%);
+}
+
+.pkSung__equip--slot2 {
+    top: 63%;
+    left: 38.85%;
+    transform: translateX(-50%);
+}
+
+.pkSung__equip--slot3 {
+    top: 73%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.pkSung__equip--slot4 {
+    top: 63%;
+    right: 38.85%;
+    transform: translateX(50%);
+}
+
+.pkSung__equip--slot5 {
+    top: 45%;
+    right: 30.2%;
+    transform: translateX(50%);
+}
+
+.pkSung__equip--slot.weapon__equip {
+    background: url("./imgs/weaponSlots.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.pkSung__equip--slot6 {
+    top: 13.5%;
+    right: 32.8%;
+    transform: translateX(50%);
+}
+
+.pkSung__equip--slot .inventory__info {
+    /* bottom: 100vh; */
+}
+
+.inventory__fastSlot--outWrapper {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2000;
+    zoom: .7;
+}
+
+.inventory__fastSlot--outWrapper .inventory__fastSlot {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 1vw;
+}
+
+.inventory__notify--wrapper {
+    width: auto;
+    height: 9.5vh;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    margin: 8vh 28vw;
+    display: flex;
+    align-items: center;
+    gap: 1.25vw;
+    /* overflow: hidden; */
+    z-index: 1;
+}
+
+.inventory__notify--wrapper .inventory__slot {
+    animation: showInLeft 1.5s cubic-bezier(0.23, 1, 0.320, 1) none;
+}
+
+.inventory__notify--wrapper .inventory__slot.inventory__notify--out {
+    animation: showOutLeft 1.5s cubic-bezier(0.23, 1, 0.320, 1) none;
+}
+
+.inventory__notify--wrapper .inventory__slot.weapons__item {
+    background: url("./imgs/invenItemWeapons.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.inventory__notify--wrapper .inventory__slot .inventory__item--badge {
+    position: absolute;
+    top: 0;
+    left: .05vw;
+    min-width: 2vw;
+    padding: 0 .5vw;
+    height: 2.5vh;
+    font-size: 1.1vh;
+    font-weight: var(--main-bold-font);
+    text-transform: var(--main-font-transform);
+    color: #FFFFFF;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    clip-path: polygon(0 10%, 5% 5%, 10% 0, 85% 0%, 100% 0, 100% 15%, 100% 85%, 92% 93%, 85% 100%, 15% 100%, 0 100%, 0% 85%);
+}
+
+.inventory__notify--wrapper .inventory__slot .inventory__item--badge.item__warning {
+    background-color: #c70d00;
+}
+
+.inventory__notify--wrapper .inventory__slot .inventory__item--badge.item__success {
+    background-color: #108d00;
+}
+
+.inventory__notify--wrapper .inventory__slot .inventory__item--badge.item__info {
+    background-color: #00a2b8;
+}
+
+.inventory__notify--wrapper .inventory__slot .inventory__info .inventory__item--name {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 65%;
+}
+
+.modal__action--container input {
+    width: 60%;
+    height: 20%;
+    background: none;
+    border-radius: .25vw;
+    padding: 0 1vw;
+    border-bottom: .25vh solid rgba(89, 236, 255, 0.905);
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    outline: none;
+    color: var(--main-white-color);
+    text-align: center;
+    font-size: 1.6vh;
+}
+
+@keyframes showInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-5vh);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes showOutLeft {
+    0% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+    100% {
+        opacity: 0;
+        transform: translateX(-5vh);
+    }
+}

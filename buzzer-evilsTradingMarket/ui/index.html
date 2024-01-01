@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div id="container">
+        <div class="wrapper">
+            <div class="tradingMarket__topRight">
+                <div class="tradingMarket__topRight--item-left animate__animated animate__fadeIn animate__delay-6s">
+                    <div class="user__name">hwan dep trai</div>
+                    <div class="user__account--wrapper">
+                        <div class="user__account--item">
+                            <div class="user__account--content" id="user-cash">$ 7,030</div>
+                            <img src="./imgs/ecoin.png" alt="" class="account__icon">
+                        </div>
+                        <div class="user__account--item">
+                            <div class="user__account--content" id="user-bank">$ 7,030</div>
+                            <img src="./imgs/cash.png" alt="" class="account__icon">
+                        </div>
+                    </div>
+                </div>
+                <div class="tradingMarket__topRight--item-right animate__animated animate__fadeIn animate__delay-8s">
+                    <div class="avatar__border"></div>
+                    <img src="./imgs/avatar.png" alt="" class="avatar__user">
+                </div>
+            </div>
+            <div class="tradingMarket__btn--wrapper">
+                <button class="tradingMarket__btn animate__animated animate__fadeIn" id="tatCa-btn">tất cả gd</button>
+                <button class="tradingMarket__btn animate__animated animate__fadeIn animate__delay-4s" id="caNhan-btn">gd cá nhân</button>
+            </div>
+            <img src="./imgs/tatCaGiaoDichHeader.png" alt="" class="tradingMarket__header--content animate__animated animate__fadeIn animate__delay-2s">
+            <div class="tradingMarket__section" id="tatCaGiaoDich-wrapper">
+                <div class="tradingMarket__action--list">
+                    <div class="tradingMarket__action--btn animate__animated animate__fadeInLeft animate__delay-10s" data-action="allproduct">Tất Cả</div>
+                    <div class="tradingMarket__action--btn animate__animated animate__fadeInLeft animate__delay-10s" data-action="favoriteList">Yêu Thích</div>
+                    <div class="tradingMarket__action--btn animate__animated animate__fadeInLeft animate__delay-14s" data-action="weapons">vũ khí</div>
+                    <div class="tradingMarket__action--btn animate__animated animate__fadeInLeft animate__delay-16s" data-action="components">phụ kiện</div>
+                </div>
+                <div class="trandingMarket__item--list">
+
+                </div>
+                <div class="tradingMarket__cart--wrapper animate__animated animate__fadeInRight animate__delay-16s">
+                    <div class="tradingMarket__cart--list">
+
+                    </div>
+                    
+                    <div class="tradingMarket__cart--action">
+                        <div class="tradingMarket__cart--action-left">
+                            <div class="tradingMarket__cart--action-totalHeader">Tổng đơn:</div>
+                            <div class="tradingMarket__cart--total">$0</div>
+                        </div>
+                        <div class="tradingMarket__cart--action-right">
+                            <div class="tradingMarket__cart--action-btn" id="buy-item">mua</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tradingMarket__section" id="giaoDiCaNhan-wrapper">
+                <div class="tradingMarket__left animate__animated animate__fadeInLeft">
+                    <div class="tradingMarket__gdHeader">item của bạn</div>
+                    <div class="tradingMarket__inventory--list" id="user-inventory">
+                        <div class="inventory__row">
+                            <div class="tradingMarket__inventory--item" data-items="">
+                                <div class="tradingMarket__inventory--header">
+                                    <div class="tradingMarket__inventory--content" id="inventory-weight">300g</div>
+                                    <div class="tradingMarket__inventory--content" id="inventory-count">07</div>
+                                </div>
+                                <div class="tradingMarket__inventory--imgWrapper">
+                                    <img src="./imgs/daTho.png" alt="" class="inventory__img">
+                                </div>
+                                <div class="tradingMarket__inventory--content" id="inventory-name">da tho</div>
+                            </div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                        </div>
+                        <div class="inventory__row">
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                        </div>
+                        <div class="inventory__row">
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                        </div>
+                        <div class="inventory__row">
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                        </div>
+                        <div class="inventory__row">
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tradingMarket__right animate__animated animate__fadeInRight">
+                    <div class="tradingMarket__gdHeader">bày bán</div>
+                    <div class="tradingMarket__inventory--list" id="sell-list">
+                        <div class="inventory__row">
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                        </div>
+                        <div class="inventory__row">
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                        </div>
+                        <div class="inventory__row">
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                        </div>
+                        <div class="inventory__row">
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                        </div>
+                        <div class="inventory__row">
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                            <div class="tradingMarket__inventory--item"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="overlay" id="info-wrapper">
+                    <info class="inventory__info animate__animated animate__zoomIn">
+                        <div class="inventory__info--left">
+                            <div class="inventory__info--content inventory__info--name" data-items="">da tho</div>
+                            <img src="./imgs/daTho.png" alt="" class="inventory__info--img">
+                        </div>
+                        <div class="inventory__info--right">
+                            <div class="inventory__info--actionItem">
+                                <div class="inventory__info--content">Số lượng</div>
+                                <div class="inventory__info--action">
+                                    <div class="inventory__info--count">x1</div>
+                                    <div class="inventory__info--btn" id="inventory-remove">
+                                        <img src="./imgs/remove.png" alt="">
+                                    </div>
+                                    <div class="inventory__info--btn" id="inventory-add">
+                                        <img src="./imgs/add.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="inventory__info--actionItem">
+                                <div class="inventory__info--content">Giá bán</div>
+                                <div class="inventory__info--action">
+                                    <input type="number" class="inventory__info--price" id="product-price">
+                                </div>
+                            </div>
+                            <div class="inventory__info--actionItem">
+                                <div class="inventory__info--content">Thuế</div>
+                                <div class="inventory__info--action">
+                                    <div class="inventory__info--price" id="product-tax">$ 0</div>
+                                </div>
+                            </div>
+                            <div class="inventory__info--actionItem">
+                                <div class="inventory__info--content">Tổng giá</div>
+                                <div class="inventory__info--action">
+                                    <div class="inventory__info--price" id="product-totalPrice">$ 0</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="inventory__info--btnAction" id="accept-sell">
+                            bày bán
+                        </div>
+                    </info>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js" integrity="sha512-pumBsjNRGGqkPzKHndZMaAG+bir374sORyzM3uulLV14lN5LyykqNk8eEeUlUkB3U0M4FApyaHraT65ihJhDpQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./app.js"></script>
+</body>
+</html>

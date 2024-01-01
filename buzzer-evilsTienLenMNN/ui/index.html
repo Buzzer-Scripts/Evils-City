@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="./style.css">
+    <title>Buzzer Evils Tiến Lên Miền Nam</title>
+    <style>
+        .swiper {
+            width: 100%;
+            height: 100%;
+        }
+
+        .swiper-slide {
+            width: 100%;
+            height: 100%;
+            z-index: 999;
+            position: relative;
+        }
+
+        .swiper-pagination {
+            /* left: -.3vw; */
+            z-index: 9999 !important;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div class="taoBan__wrapper animate__animated animate__fadeInDown" style=" display: none;">
+            <div class="logo__preview"> 
+                <img src="./imgs/logo.png" alt="" class="logo">
+            </div>
+            <div class="taoBan__btn">
+                <div class="taoBan__btn--withUser"></div>
+                <div class="taoBan__btn--withAI"></div>
+            </div>
+        </div>
+        <div class="mainTaoBan__wrapper" style=" display: none;">
+            <img src="./imgs/goBackBtn.png" alt="" class="goBack__btn" id="back-mainMenu">
+            <div class="taoBanMoi__btn"></div>
+            <div class="vaoBanNhanh__btn"></div>
+            <input type="text" id="idBan" name="idBan" placeholder="nhập id bàn" autocomplete="off">
+            <div class="mainTaoBan__body">
+                <div class="mainTaoBan__header">
+                    <div class="mainTaoBan__header--item">bàn</div>
+                    <div class="mainTaoBan__header--item">mức cược</div>
+                    <div class="mainTaoBan__header--item">số người</div>
+                    <div class="mainTaoBan__header--item">người xem</div>
+                </div>
+                <div class="mainTaoBan__list">
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper" id="ban-lists">
+                            <div class="swiper-slide">
+                                <div class="mainTaoBan__item--slide">
+                                    <div class="mainTaoBan__item--container">
+                                        <div class="mainTaoBan__item banName">Nhà tôi có 2 con dê vàng he he he</div>
+                                    </div>                                    
+                                    <div class="mainTaoBan__item betMoney">
+                                        <img src="./imgs/betCoin.png" class="mainTaoBan__betIcon">
+                                        <p>50k</p>
+                                    </div>
+                                    <div class="mainTaoBan__item">
+                                        <div class="mainTaoBan__4player playerCount">
+                                            <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon" data-slot="1">
+                                            <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon" data-slot="2">
+                                            <img src="./imgs/nonUserSlot.png" class="mainTaoBan__playerIcon" data-slot="3">
+                                            <img src="./imgs/nonUserSlot.png" class="mainTaoBan__playerIcon" data-slot="4">
+                                        </div>
+                                    </div>
+                                    <div class="mainTaoBan__item viewerCount">
+                                        <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon" data-slot="5">
+                                        <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon" data-slot="6">
+                                        <img src="./imgs/lockRoom.png" alt="" class="lockRoom__icon">
+                                    </div>
+                                </div>
+                                <div class="mainTaoBan__item--slide">
+                                    <div class="mainTaoBan__item--container">
+                                        <div class="mainTaoBan__item banName">PRO THÌ VÀO</div>
+                                    </div>
+                                    <div class="mainTaoBan__item betMoney">
+                                        <img src="./imgs/betCoin.png" class="mainTaoBan__betIcon">
+                                        <p>200k</p>
+                                    </div>
+                                    <div class="mainTaoBan__item playerCount">
+                                        <div class="mainTaoBan__4player playerCount">
+                                            <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon" data-slot="1">
+                                            <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon" data-slot="2">
+                                            <img src="./imgs/nonUserSlot.png" class="mainTaoBan__playerIcon" data-slot="3">
+                                            <img src="./imgs/nonUserSlot.png" class="mainTaoBan__playerIcon" data-slot="4">
+                                        </div>
+                                    </div>
+                                    <div class="mainTaoBan__item viewerCount">
+                                        <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon" data-slot="5">
+                                        <img src="./imgs/nonUserSlot.png" class="mainTaoBan__playerIcon" data-slot="6">
+                                        <img src="./imgs/unLockRoom.png" alt="" class="lockRoom__icon">
+                                    </div>
+                                </div>
+                                <div class="mainTaoBan__item--slide">
+                                    <div class="mainTaoBan__item--container">
+                                        <div class="mainTaoBan__item banName">bàn của team SGP</div>
+                                    </div>
+                                    <div class="mainTaoBan__item betMoney">
+                                        <img src="./imgs/betCoin.png" class="mainTaoBan__betIcon">
+                                        <p>100k</p>
+                                    </div>
+                                    <div class="mainTaoBan__item playerCount">
+                                        <div class="mainTaoBan__2player playerCount">
+                                            <img src="./imgs/userSlot2.png" class="mainTaoBan__playerIcon" data-slot="1">
+                                            <img src="./imgs/nonUserSlot.png" class="mainTaoBan__playerIcon" data-slot="2">
+                                        </div>
+                                    </div>
+                                    <div class="mainTaoBan__item viewerCount">
+                                        <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon" data-slot="3">
+                                        <img src="./imgs/nonUserSlot.png" class="mainTaoBan__playerIcon" data-slot="4">
+                                        <img src="./imgs/unLockRoom.png" alt="" class="lockRoom__icon">
+                                    </div>
+                                </div>
+                                <div class="mainTaoBan__item--slide">
+                                    <div class="mainTaoBan__item--container">
+                                        <div class="mainTaoBan__item banName">BÀN #13436</div>
+                                    </div>
+                                    <div class="mainTaoBan__item betMoney">
+                                        <img src="./imgs/betCoin.png" class="mainTaoBan__betIcon">
+                                        <p>100k</p>
+                                    </div>
+                                    <div class="mainTaoBan__item playerCount">
+                                        <div class="mainTaoBan__4player playerCount">
+                                            <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon" data-slot="1">
+                                            <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon" data-slot="2">
+                                            <img src="./imgs/nonUserSlot.png" class="mainTaoBan__playerIcon" data-slot="3">
+                                            <img src="./imgs/nonUserSlot.png" class="mainTaoBan__playerIcon" data-slot="4">
+                                        </div>
+                                    </div>
+                                    <div class="mainTaoBan__item viewerCount">
+                                        <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon" data-slot="3">
+                                        <img src="./imgs/nonUserSlot.png" class="mainTaoBan__playerIcon" data-slot="4">
+                                        <img src="./imgs/unLockRoom.png" alt="" class="lockRoom__icon">
+                                    </div>
+                                </div>
+                                <div class="mainTaoBan__item--slide">
+                                    <div class="mainTaoBan__item--container">
+                                        <div class="mainTaoBan__item banName">BÀN #13437</div>
+                                    </div>
+                                    <div class="mainTaoBan__item betMoney">
+                                        <img src="./imgs/betCoin.png" class="mainTaoBan__betIcon">
+                                        <p>100k</p>
+                                    </div>
+                                    <div class="mainTaoBan__item playerCount">
+                                        <div class="mainTaoBan__4player playerCount">
+                                            <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon" data-slot="1">
+                                            <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon" data-slot="2">
+                                            <img src="./imgs/nonUserSlot.png" class="mainTaoBan__playerIcon" data-slot="3">
+                                            <img src="./imgs/nonUserSlot.png" class="mainTaoBan__playerIcon" data-slot="4">
+                                        </div>
+                                    </div>
+                                    <div class="mainTaoBan__item viewerCount">
+                                        <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon" data-slot="3">
+                                        <img src="./imgs/nonUserSlot.png" class="mainTaoBan__playerIcon" data-slot="4">
+                                        <img src="./imgs/unLockRoom.png" alt="" class="lockRoom__icon">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="taoBanMoi__wrapper animate__animated" style="display: none;">
+            <img src="./imgs/goBackBtn.png" alt="" class="goBack__btn" id="back-joinList">
+            <div class="accept__taoBan"></div>
+            <div class="taoBanMoi__body">
+                <div class="taoBanMoi__left">
+                    <div class="taoBanMoi__header">mức cược</div>
+                    <div class="taoBanMoi__mucDat--row">
+                        <div class="taoBanMoi__mucDat--item" data-bet="5000">
+                            <img src="./imgs/betCoin.png" class="mucDat__icon">
+                            <p>5k</p>
+                        </div>
+                        <div class="taoBanMoi__mucDat--item" data-bet="250000">
+                            <img src="./imgs/betCoin.png" class="mucDat__icon">
+                            <p>250k</p>
+                        </div>
+                    </div>
+                    <div class="taoBanMoi__mucDat--row">
+                        <div class="taoBanMoi__mucDat--item" data-bet="25000">
+                            <img src="./imgs/betCoin.png" class="mucDat__icon">
+                            <p>25k</p>
+                        </div>
+                        <div class="taoBanMoi__mucDat--item" data-bet="500000">
+                            <img src="./imgs/betCoin.png" class="mucDat__icon">
+                            <p>500k</p>
+                        </div>
+                    </div>
+                    <div class="taoBanMoi__mucDat--row">
+                        <div class="taoBanMoi__mucDat--item" data-bet="50000">
+                            <img src="./imgs/betCoin.png" class="mucDat__icon">
+                            <p>50k</p>
+                        </div>
+                        <div class="taoBanMoi__mucDat--item" data-bet="1000000">
+                            <img src="./imgs/betCoin.png" class="mucDat__icon">
+                            <p>1m</p>
+                        </div>
+                    </div>
+                    <div class="taoBanMoi__mucDat--row">
+                        <div class="taoBanMoi__mucDat--item" data-bet="100000">
+                            <img src="./imgs/betCoin.png" class="mucDat__icon">
+                            <p>100k</p>
+                        </div>
+                        <div class="taoBanMoi__mucDat--item" data-bet="2000000">
+                            <img src="./imgs/betCoin.png" class="mucDat__icon">
+                            <p>2m</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="taoBanMoi__right">
+                    <div class="taoBanMoi__header">loại bàn</div>
+                    <div class="taoBanMoi__loaiPhong">
+                        <div class="taoBanMoi__loaiPhong--item" data-loai-ban="riengTu">riêng tư</div>
+                        <div class="taoBanMoi__loaiPhong--item" data-loai-ban="congKhai">công khai</div>
+                    </div>
+                    <div class="taoBanMoi__description">Bàn công khai sẽ hiển thị trên danh sách bàn và bất kì ai cũng có thể vào bàn. Bàn riêng tư cần có <span>ID BÀN</span> để vào.</div>
+                    <div class="bar"></div>
+                    <div class="taoBanMoi__header">chế độ chơi</div>
+                    <div class="taoBanMoi__soLuongNguoiChoi">
+                        <div class="taoBanMoi__soLuongNguoiChoi--item ban4Nguoi" data-nguoi-choi="4">
+                            <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon">
+                            <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon">
+                            <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon">
+                            <img src="./imgs/userSlot.png" class="mainTaoBan__playerIcon">
+                        </div>
+                        <div class="taoBanMoi__soLuongNguoiChoi--item ban2Nguoi" data-nguoi-choi="2">
+                            <img src="./imgs/userSlot2.png" class="mainTaoBan__playerIcon">
+                            <img src="./imgs/userSlot2.png" class="mainTaoBan__playerIcon">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="banChoi__wrapper">
+            <div class="logo__wrapper">
+                <img src="./imgs/logo2.png" alt="" class="logo2">
+            </div>
+            <div class="totalUser__playing--wrapper">
+                <span id="totalUserPlayer">4</span>/6
+            </div>
+            <div class="totalBan__bet--wrapper">
+                <img src="./imgs/coinImg.png" alt="" class="coinBet__img">
+                <p id="totalBanBet">200k</p>
+            </div>
+            <div class="totalView__wrapper heheqwe"></div>
+            <div class="banId__content">id bàn: <span>2407</span></div>
+            <div class="banTopAction__wrapper">
+                <img src="./imgs/goBackBtn.png" alt="" class="banTopGoBack__btn heheqwe" id="backBtn-mainTaoBan">
+                <img src="./imgs/settingBtn.png" alt="" class="banTopGoBack__btn heheqwe" id="settingBtn-ban">
+                <div class="banTopGoBack__btn heheqwe" id="chatBtn-ban"></div>
+            </div>
+            <div class="deck"></div>            
+            <div class="banNguoiChoi__info--wrapper player1" data-player="otherPlayer1">
+                <img src="./imgs/chuPhong.png" alt="" class="chuPhong__img" data-owner="owner">
+                <div class="userAvatar"></div>
+                <div class="banNguoiChoi__info--right">
+                    <div class="userName">hwanjr.</div>
+                    <div class="userMoney">
+                        <img src="./imgs/coinImg.png" alt="" class="coinImg">
+                        <p>241.840K</p>
+                    </div>
+                </div>
+                <div class="showBaiAn__wrapper">
+                    <div class="showBaiAn">
+
+                    </div>
+                    <div class="showBaiAn__count">0</div>
+                </div>
+            </div>
+            <div class="banNguoiChoi__info--wrapper player2" data-player="otherPlayer2">
+                <img src="./imgs/chuPhong.png" alt="" class="chuPhong__img hide" data-owner="none">
+                <div class="userAvatar"></div>
+                <div class="banNguoiChoi__info--right">
+                    <div class="userName">SGO_MINHka</div>
+                    <div class="userMoney">
+                        <img src="./imgs/coinImg.png" alt="" class="coinImg">
+                        <p>1.724M</p>
+                    </div>
+                </div>
+                <div class="showBaiAn__wrapper">
+                    <div class="showBaiAn">
+
+                    </div>
+                    <div class="showBaiAn__count">0</div>
+                </div>
+            </div>
+            <div class="banNguoiChoi__wrapper" data-player="user">
+                <div class="danhBtn heheqwe"></div>
+                <div class="xepBaiBtn heheqwe"></div>
+                <div class="huyBoBtn heheqwe"></div>
+                <div class="emojiBtn heheqwe">
+                    <img src="./imgs/hihi.png" alt="" class="emojiBtn__img">
+                </div>
+                <div class="emoji__container" style="display: none;">
+                    <img src="./imgs/closeBtn.png" alt="" class="close__icon animate__animated animate__fadeIn animate__delay-4s" id="closeEmojiBtn">
+                    <div class="emojiTop animate__animated animate__fadeInRight animate__delay-2s">
+                        <div class="emoji__row">
+                            <div class="emoji__item" data-emoji-show="cong">
+                                <img src="./imgs/emoji/cong.png" alt="" class="cong">
+                            </div>
+                            <div class="emoji__item" data-emoji-show="chat">
+                                <img src="./imgs/emoji/chat.png" alt="" class="chat">
+                            </div>
+                        </div>
+                        <div class="emoji__row">
+                            <div class="emoji__item" data-emoji-show="hehe">
+                                <img src="./imgs/emoji/hehe.png" alt="" class="hehe">
+                            </div>
+                            <div class="emoji__item" data-emoji-show="heone">
+                                <img src="./imgs/emoji/heone.png" alt="" class="heone">
+                            </div>
+                        </div>
+                        <div class="emoji__row">
+                            <div class="emoji__item" data-emoji-show="heonuane">
+                                <img src="./imgs/emoji/heonuane.png" alt="" class="heonuane">
+                            </div>
+                            <div class="emoji__item" data-emoji-show="dene">
+                                <img src="./imgs/emoji/dene.png" alt="" class="dene">
+                            </div>
+                        </div>
+                        <div class="emoji__row">
+                            <div class="emoji__item" data-emoji-show="thadeba">
+                                <img src="./imgs/emoji/thadeba.png" alt="" class="thadeba">
+                            </div>
+                            <div class="emoji__item" data-emoji-show="khongchove">
+                                <img src="./imgs/emoji/khongchove.png" alt="" class="khongchove">
+                            </div>
+                        </div>
+                        <div class="emoji__row">
+                            <div class="emoji__item" data-emoji-show="nani">
+                                <img src="./imgs/emoji/nani.png" alt="" class="nani">
+                            </div>
+                            <div class="emoji__item" data-emoji-show="choemve">
+                                <img src="./imgs/emoji/choemve.png" alt="" class="choemve">
+                            </div>
+                        </div>
+                        <div class="emoji__row">
+                            <div class="emoji__item" data-emoji-show="nanidi">
+                                <img src="./imgs/emoji/nanidi.png" alt="" class="nanidi">
+                            </div>
+                            <div class="emoji__item" data-emoji-show="lao">
+                                <img src="./imgs/emoji/lao.png" alt="" class="lao">
+                            </div>
+                        </div>
+                        <div class="emoji__row">
+                            <div class="emoji__item" data-emoji-show="nhanhlenma">
+                                <img src="./imgs/emoji/nhanhlenma.png" alt="" class="nhanhlenma">
+                            </div>
+                            <div class="emoji__item" data-emoji-show="hmm">
+                                <img src="./imgs/emoji/!!!.png" alt="" class="hmm">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="emojiBottom animate__animated animate__fadeInUp">
+                        <img src="./imgs/emoji/laugh.png" alt="" class="emojiBottom__icon" data-emoji-show="laugh">
+                        <img src="./imgs/emoji/love.png" alt="" class="emojiBottom__icon" data-emoji-show="love">
+                        <img src="./imgs/emoji/bored.png" alt="" class="emojiBottom__icon" data-emoji-show="bored">
+                        <img src="./imgs/emoji/scream.png" alt="" class="emojiBottom__icon" data-emoji-show="scream">
+                        <img src="./imgs/emoji/cry.png" alt="" class="emojiBottom__icon" data-emoji-show="cry">
+                        <img src="./imgs/emoji/angry.png" alt="" class="emojiBottom__icon" data-emoji-show="angry">
+                    </div>
+                </div>
+                <div class="chatBox__container" id="chatBox" style="display: none;">
+                    <div class="chatBox__wrapper animate__animated animate__fadeInDown">
+                        <img src="./imgs/closeBtn.png" alt="" class="close__icon" id="closeChatBtn">
+                        <div class="chatBox__header">chat box</div>
+                        <div class="chatBox__list">
+                            <div class="chatBox__list--item">
+                                <div class="chatBox__user--name">
+                                    <span class="user__id">[241]</span>
+                                    <span>hello:</span> <span class="chatBox__user--content">Lorem ipsum dolor31231231231 12123 12312313  3123123123123123123123</span> 
+                                </div>
+                            </div>
+                            <div class="chatBox__list--item">
+                                <div class="chatBox__user--name">
+                                    <span class="user__id">[241]</span>
+                                    <span>hello:</span> <span class="chatBox__user--content">Lorem ipsum dolor31231231231 12123 12312313  3123123123123123123123</span> 
+                                </div>
+                            </div>
+                            <div class="chatBox__list--item">
+                                <div class="chatBox__user--name">
+                                    <span class="user__id">[241]</span>
+                                    <span>hello:</span> <span class="chatBox__user--content">Lorem ipsum dolor31231231231 12123 12312313  3123123123123123123123</span> 
+                                </div>
+                            </div>
+                            <div class="chatBox__list--item">
+                                <div class="chatBox__user--name">
+                                    <span class="user__id">[241]</span>
+                                    <span>hello:</span> <span class="chatBox__user--content">Lorem ipsum dolor31231231231 12123 12312313  3123123123123123123123</span> 
+                                </div>
+                            </div>
+                            <div class="chatBox__list--item">
+                                <div class="chatBox__user--name">
+                                    <span class="user__id">[241]</span>
+                                    <span>hello:</span> <span class="chatBox__user--content">Lorem ipsum dolor31231231231 12123 12312313  3123123123123123123123</span> 
+                                </div>
+                            </div>
+                            <div class="chatBox__list--item">
+                                <div class="chatBox__user--name">
+                                    <span class="user__id">[241]</span>
+                                    <span>hello:</span> <span class="chatBox__user--content">Lorem ipsum dolor31231231231 12123 12312313  3123123123123123123123</span> 
+                                </div>
+                            </div>
+                            <div class="chatBox__list--item">
+                                <div class="chatBox__user--name">
+                                    <span class="user__id">[241]</span>
+                                    <span>hello:</span> <span class="chatBox__user--content">Lorem ipsum dolor31231231231 12123 12312313  3123123123123123123123</span> 
+                                </div>
+                            </div>
+                        </div>
+                        <div class="chatBox__input--wrapper">
+                            <input type="text" autocomplete="off" name="userInput" id="userInput">
+                            <div class="chatBox__input--btn">
+                                <img src="./imgs/sendMessageIcon.png" alt="" class="send__icon">
+                                <div class="chatBox__input--content">gửi</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="countDownTimer">10s</div>
+                <div class="banNguoiChoi__info--wrapper">
+                    <img src="./imgs/chuPhong.png" alt="" class="chuPhong__img hide" data-owner="none">
+                    <div class="userAvatar"></div>
+                    <div class="banNguoiChoi__info--right">
+                        <div class="userName">hwanjr dep trai</div>
+                        <div class="userMoney">
+                            <img src="./imgs/coinImg.png" alt="" class="coinImg">
+                            <p>521.903k</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="showBai__wrapper"></div>
+            </div>
+            <div class="banNguoiChoi__info--wrapper player4" data-player="otherPlayer4">
+                <img src="./imgs/chuPhong.png" alt="" class="chuPhong__img hide" data-owner="none">
+                <div class="userAvatar"></div>
+                <div class="banNguoiChoi__info--right">
+                    <div class="userName">hwanjr.</div>
+                    <div class="userMoney">
+                        <img src="./imgs/coinImg.png" alt="" class="coinImg">
+                        <p>2.014M</p>
+                    </div>
+                </div>
+                <div class="showBaiAn__wrapper">
+                    <div class="showBaiAn">
+
+                    </div>
+                    <div class="showBaiAn__count">0</div>
+                </div>
+            </div>
+        </div>
+        <div class="showBai__overlay" data-show="user">
+            <div class="showBai__header--name">10 Pích</div>
+            <div class="showBai__close--btn">Thoát chế độ xem</div>
+        </div>
+        <div class="modal__placeName--container" id="modal-placeNameWrapper" style="display: none;">
+            <div class="modal__placeName--wrapper animate__animated animate__fadeInDown">
+                <h3>
+                    vui lòng đặt <span>tên phòng</span> để bắt đầu ván chơi!!!
+                </h3>
+                <input type="text" id="phongName" name="phongName">
+                <div class="modal__placeName--btnAction">
+                    <button class="modal__placeName--btn btn__danger">hủy</button>
+                    <button class="modal__placeName--btn btn__success">đồng ý</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" integrity="sha512-16esztaSRplJROstbIIdwX3N97V1+pZvV33ABoG1H2OyTttBxEGkTsoIVsiP1iaTtM8b3+hu2kB6pQ4Clr5yug==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js" integrity="sha512-3gJwYpMe3QewGELv8k/BX9vcqhryRdzRMxVfq6ngyWXwo03GFEzjsUm8Q7RZcHPHksttq7/GFoxjCVUjkjvPdw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./swiper-bundle.min.js"></script>
+    <script src="./app.js"></script>
+    <script type="text/javascript">
+        var swiper = new Swiper(".mySwiper", {
+            spaceBetween: 20,
+            direction: "vertical",
+            mousewheel: true,
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+        });
+    </script>
+</body>
+</html>

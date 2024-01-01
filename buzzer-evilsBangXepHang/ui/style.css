@@ -1,0 +1,313 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&display=swap');
+
+* {
+    -webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+:root {
+    --main-font-transform: uppercase;
+    --main-light-font: 400;
+    --main-bold-font: 700;
+    --main-white-color: #FFFFFF;
+    --main-normal-style: normal;
+    --main-shadow-font: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    --main-box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    --overlay-multiplier: 1;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    /* display: none; */
+}
+
+#container {
+    position: relative;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    background: url("./imgs/background.png") center center no-repeat;
+    background-size: 100% 100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wrapper {
+    width: 85vw;
+    height: 89.5vh;
+    border-radius: 2.4vh;
+    background: rgba(0, 34, 41, 0.88);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* padding-top:1vh; */
+    overflow: hidden;
+}
+
+.top__board {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 9.5vh;
+    zoom: .9;
+    margin-bottom: 4.8vh;
+}
+
+.top__board .board {
+    position: relative;
+}
+
+.board.top1 {
+    width: 21vw;
+    height: 37vh;
+    background: url("./imgs/rank1.png") center center no-repeat;
+    background-size: 100% 100%;
+    animation: zoom 3.5s ease infinite none;
+}
+
+.board.top2 {
+    width: 19.8vw;
+    height: 33.3vh;
+    background: url("./imgs/rank2.png") center center no-repeat;
+    background-size: 100% 100%;
+    /* animation: zoom2 3.5s ease infinite none; */
+}
+
+.board.top3 {
+    width: 18vw;
+    height: 32.3vh;
+    background: url("./imgs/rank3.png") center center no-repeat;
+    background-size: 100% 100%;
+    /* animation: zoom3 3.5s ease infinite none; */
+}
+
+.board__name--wrapper {
+    position: absolute;
+    top: 70.5%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: .8vh;
+}
+
+
+.board.top2 .board__name--wrapper {
+    top: 76.8%;
+}
+
+.board.top3 .board__name--wrapper {
+    top: 81%;
+}
+
+.board__name--gang {
+    color: #ADFF00;
+    font-size: 2vh;
+    font-weight: var(--main-bold-font);
+    text-transform: var(--main-font-transform);
+}
+
+.board__name--point {
+    color: #00D6F3;
+    font-size: 1.6vh;
+    font-weight: 500;
+}
+
+.body__board {
+    width: 74vw;
+}
+
+.body__header {
+    width: 100%;
+    height: 4.4vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2.4vh;
+}
+
+.body__header .badge {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 -.21vw;
+    font-size: 2vh;
+    font-weight: var(--main-bold-font);
+    text-transform: var(--main-font-transform);
+}
+
+.rank__badge {
+    width: 6.5%;
+    background: url("./imgs/rankBadge.png") center center no-repeat;
+    background-size: 100% 100%;
+    color: #2E010C;
+}
+
+.gangName__badge {
+    width: 20%;
+    background: url("./imgs/greenBadge.png") center center no-repeat;
+    background-size: 100% 100%;
+    color: #002734;
+}
+
+.gangMember__badge,
+.gangDirty__badge,
+.gangRobbery__badge, 
+.gangChiemDong__badge,
+.gangEvent__badge,
+.gangTotalPoint__badge {
+    width: 13.5%;
+    background: url("./imgs/blueBadge.png") center center no-repeat;
+    background-size: 100% 100%;
+    color: #002734;
+}
+
+.gangTotalPoint__badge {
+    background: url("./imgs/greenBadge2.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.board__list {
+    width: 100%;
+    height: 35vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.board__item {
+    width: 100%;
+    height: 4.4vh;
+    display: flex;
+    align-items: center;
+    gap: .4vh;
+    margin-bottom: 1.6vh;
+}
+
+.board__item .board__badge {
+    height: 100%;
+    border-radius: .4vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.board__item .board__rank {
+    width: 6.5%;
+    border: .1vh solid rgba(219, 30, 76, 0.48);
+    background: rgba(49, 0, 12, 0.88);
+    font-size: 1.6vh;
+    font-weight: 500;
+    color: #DB1E4C;
+    
+}
+
+.board__item .board__rank.rank1,
+.board__item .board__rank.rank2,
+.board__item .board__rank.rank3 {
+    border: .1vh solid rgba(255, 229, 0, 0.48);
+    background: rgba(136, 114, 0, 0.88);
+    color: #FFD600;
+}
+
+.board__gang--name {
+    width: 20%;
+    border: .1vh solid rgba(173, 255, 0, 0.48);
+    background: rgba(173, 255, 0, 0.16);
+    font-size: 1.9vh;
+    color: #ADFF00;
+    font-weight: var(--main-bold-font);
+    text-transform: var(--main-font-transform);
+}
+
+.board__gang--member,
+.board__gang--dirty,
+.board__gang--robbery,
+.board__gang--chiemdong,
+.board__gang--event,
+.board__gang--totalpoint {
+    width: 13.5%;
+    border: .1vh solid rgba(0, 214, 243, 0.48);
+    background: rgba(0, 214, 243, 0.24);
+    font-size: 1.6vh;
+    color: #00D6F3;
+    font-weight: 500;
+}
+
+.board__gang--totalpoint {
+    color: #ADFF00;
+    border: .1vh solid rgba(173, 255, 0, 0.48);
+    background: rgba(173, 255, 0, 0.16);
+}
+
+@keyframes zoom {
+    0%, 100% {
+        opacity: .5;
+        transform: scale(1);
+        filter: none;
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.15);
+        filter: drop-shadow(0 0 12px gold);
+    }
+}
+
+@keyframes zoom2 {
+    0%, 100% {
+        opacity: .5;
+        transform: scale(1);
+        filter: none;
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.15);
+        filter: drop-shadow(0 0 12px white);
+    }
+}
+
+@keyframes zoom3 {
+    0%, 100% {
+        opacity: .5;
+        transform: scale(1);
+        filter: none;
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.15);
+        filter: drop-shadow(0 0 12px #C26E2F);
+    }
+}
+
+
+/* C26E2F */

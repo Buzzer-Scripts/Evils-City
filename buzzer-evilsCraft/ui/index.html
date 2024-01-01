@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Buzzer Evils Chế Tạo</title>
+</head>
+<body>
+    <div id="container">
+        <div class="craft__topHeader">
+            <div class="craft__topLeft">
+                <div class="craft__topLeft--item-left animate__animated animate__fadeIn">
+                    <div class="craft__topLeft--item-content">tất cả</div>
+                    <img src="./imgs/dropDownIcon.png" alt="" class="dropDown__icon">
+                </div>
+                <input class="craft__topLeft--item-right animate__animated animate__fadeIn animate__delay-1s" type="text" name="craftItemInput" id="craftItemInput" placeholder="nhập tên vật phẩm...">
+                <img src="./imgs/searchIcon.png" alt="" class="search__icon animate__animated animate__fadeIn animate__delay-1s">
+            </div>
+            <div class="craft__topRight animate__animated animate__fadeIn animate__delay-2s">
+                <div class="craft__topRight--item-left">
+                    <div class="user__name">hwan dep trai</div>
+                    <div class="user__account--wrapper">
+                        <div class="user__account--item">
+                            <div class="user__account--content" id="user-ecoin">$ 7,030</div>
+                            <img src="./imgs/ecoin.png" alt="" class="account__icon">
+                        </div>
+                        <div class="user__account--item">
+                            <div class="user__account--content" id="user-cash">$ 7,030</div>
+                            <img src="./imgs/cash.png" alt="" class="account__icon">
+                        </div>
+                    </div>
+                </div>
+                <div class="craft__topRight--item-right">
+                    <div class="avatar__border"></div>
+                    <img src="./imgs/avatar.png" alt="" class="avatar__user">
+                </div>
+            </div>
+        </div>
+        <div class="wrapper">
+            <div class="craft__list animate__animated animate__fadeInLeft">
+                <!-- <div class="craft__item">
+                    <div class="craft__item--header">
+                        <div class="craft__item--name">rìu sắt</div>
+                        <div class="craft__item--weight-info">
+                            <div class="weight__count"><span>0.8</span> kg</div>
+                            <img src="./imgs/bagIcon.png" alt="" class="weight__icon">
+                        </div>
+                    </div>
+                    <div class="craft__item--preview">
+                        <img src="./imgs/test.png" alt="" class="product__preview">
+                    </div>
+                    <div class="craft__item--btn">thông tin</div>
+                </div>
+                <div class="craft__item">
+                    <div class="craft__item--header">
+                        <div class="craft__item--name">rìu sắt</div>
+                        <div class="craft__item--weight-info">
+                            <div class="weight__count"><span>0.8</span> kg</div>
+                            <img src="./imgs/bagIcon.png" alt="" class="weight__icon">
+                        </div>
+                    </div>
+                    <div class="craft__item--preview">
+                        <img src="./imgs/test.png" alt="" class="product__preview">
+                    </div>
+                    <div class="craft__item--btn">thông tin</div>
+                </div>
+                <div class="craft__item">
+                    <div class="craft__item--header">
+                        <div class="craft__item--name">rìu sắt</div>
+                        <div class="craft__item--weight-info">
+                            <div class="weight__count"><span>0.8</span> kg</div>
+                            <img src="./imgs/bagIcon.png" alt="" class="weight__icon">
+                        </div>
+                    </div>
+                    <div class="craft__item--preview">
+                        <img src="./imgs/test.png" alt="" class="product__preview">
+                    </div>
+                    <div class="craft__item--btn">thông tin</div>
+                </div>
+                <div class="craft__item">
+                    <div class="craft__item--header">
+                        <div class="craft__item--name">rìu sắt</div>
+                        <div class="craft__item--weight-info">
+                            <div class="weight__count"><span>0.8</span> kg</div>
+                            <img src="./imgs/bagIcon.png" alt="" class="weight__icon">
+                        </div>
+                    </div>
+                    <div class="craft__item--preview">
+                        <img src="./imgs/test.png" alt="" class="product__preview">
+                    </div>
+                    <div class="craft__item--btn">thông tin</div>
+                </div>
+                <div class="craft__item">
+                    <div class="craft__item--header">
+                        <div class="craft__item--name">rìu sắt</div>
+                        <div class="craft__item--weight-info">
+                            <div class="weight__count"><span>0.8</span> kg</div>
+                            <img src="./imgs/bagIcon.png" alt="" class="weight__icon">
+                        </div>
+                    </div>
+                    <div class="craft__item--preview">
+                        <img src="./imgs/test.png" alt="" class="product__preview">
+                    </div>
+                    <div class="craft__item--btn">thông tin</div>
+                </div>
+                <div class="craft__item">
+                    <div class="craft__item--header">
+                        <div class="craft__item--name">rìu sắt</div>
+                        <div class="craft__item--weight-info">
+                            <div class="weight__count"><span>0.8</span> kg</div>
+                            <img src="./imgs/bagIcon.png" alt="" class="weight__icon">
+                        </div>
+                    </div>
+                    <div class="craft__item--preview">
+                        <img src="./imgs/test.png" alt="" class="product__preview">
+                    </div>
+                    <div class="craft__item--btn">thông tin</div>
+                </div>
+                <div class="craft__item">
+                    <div class="craft__item--header">
+                        <div class="craft__item--name">rìu sắt</div>
+                        <div class="craft__item--weight-info">
+                            <div class="weight__count"><span>0.8</span> kg</div>
+                            <img src="./imgs/bagIcon.png" alt="" class="weight__icon">
+                        </div>
+                    </div>
+                    <div class="craft__item--preview">
+                        <img src="./imgs/test.png" alt="" class="product__preview">
+                    </div>
+                    <div class="craft__item--btn">thông tin</div>
+                </div>
+                <div class="craft__item">
+                    <div class="craft__item--header">
+                        <div class="craft__item--name">rìu sắt</div>
+                        <div class="craft__item--weight-info">
+                            <div class="weight__count"><span>0.8</span> kg</div>
+                            <img src="./imgs/bagIcon.png" alt="" class="weight__icon">
+                        </div>
+                    </div>
+                    <div class="craft__item--preview">
+                        <img src="./imgs/test.png" alt="" class="product__preview">
+                    </div>
+                    <div class="craft__item--btn">thông tin</div>
+                </div>
+                <div class="craft__item">
+                    <div class="craft__item--header">
+                        <div class="craft__item--name">rìu sắt</div>
+                        <div class="craft__item--weight-info">
+                            <div class="weight__count"><span>0.8</span> kg</div>
+                            <img src="./imgs/bagIcon.png" alt="" class="weight__icon">
+                        </div>
+                    </div>
+                    <div class="craft__item--preview">
+                        <img src="./imgs/test.png" alt="" class="product__preview">
+                    </div>
+                    <div class="craft__item--btn">thông tin</div>
+                </div>
+                <div class="craft__item">
+                    <div class="craft__item--header">
+                        <div class="craft__item--name">rìu sắt</div>
+                        <div class="craft__item--weight-info">
+                            <div class="weight__count"><span>0.8</span> kg</div>
+                            <img src="./imgs/bagIcon.png" alt="" class="weight__icon">
+                        </div>
+                    </div>
+                    <div class="craft__item--preview">
+                        <img src="./imgs/test.png" alt="" class="product__preview">
+                    </div>
+                    <div class="craft__item--btn">thông tin</div>
+                </div> -->
+            </div>
+            <div class="craft__item--info-wrapper animate__animated animate__fadeInRight">
+                <div class="craft__item--info-top">
+                    <div class="craft__item--info-preview">
+                        <img src="" alt="" class="craft__item--info-img">
+                    </div>
+                    <div class="craft__item--info-topRight">
+                        <div class="craft__item--info-content">
+                            <div class="craft__item--info-name">Tên vật phẩm</div>
+                            <div class="craft__item--info-description">Mô tả: <span></span></div>
+                        </div>
+                        <div class="craft__item--info-timeWrapper">
+                            <div class="craft__item--info-timeContent">Chế tạo trong</div>
+                            <img src="./imgs/timeIcon.png" alt="" class="time__icon">
+                            <div class="craft__item--info-timeContent" id="time-remains"></div>
+                        </div>
+                        <div class="craft__item--info--priceNeed">
+                            <div class="craft__item--info--priceNeed--content">Cần:</div>
+                            <div class="craft__item--info--priceNeed--value"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="split__bar"></div>
+                <div class="craft__item--info-ingredientWrapper">
+                    <img src="./imgs/topItem.png" alt="" class="topItem__icon">
+                    <div class="craft__item--info-ingredientContent" style="margin-top: -6.25vh;">Vật phẩm</div>
+                    <div class="craft__item--info-ingredientList" id="ingredientList">
+                        <!-- <div class="craft__item--info-ingredientItem">
+                            <div class="craft__item--info-ingredientBadge">1</div>
+                            <div class="craft__item--info--name">Item Name</div>
+                            <div class="craft__item--info-show">
+                                <img src="./imgs/test.png" alt="">
+                            </div>
+                        </div>
+                        <div class="craft__item--info-ingredientItem">
+                            <div class="craft__item--info-ingredientBadge">2</div>
+                            <div class="craft__item--info--name">Item Name</div>
+                        </div>
+                        <div class="craft__item--info-ingredientItem">
+                            <div class="craft__item--info-ingredientBadge">3</div>
+                            <div class="craft__item--info--name">Item Name</div>
+                        </div>
+                        <div class="craft__item--info-ingredientItem">
+                            <div class="craft__item--info-ingredientBadge">4</div>
+                            <div class="craft__item--info--name">Item Name</div>
+                        </div>
+                        <div class="craft__item--info-ingredientItem">
+                            <div class="craft__item--info-ingredientBadge">5</div>
+                            <div class="craft__item--info--name">Item Name</div>
+                        </div> -->
+                    </div>
+                </div>
+                <div class="craft__item--info-ingredientWrapper" style="height: 5.6vh; margin-top: 4.8vh;">
+                    <img src="./imgs/topItem.png" alt="" class="topItem__icon">
+                    <div class="craft__item--info-ingredientContent" style="margin-top: -1.25vh;">Số lượng</div>
+                    <div class="craft__item--info-ingredientList" id="amountList">
+                        <!-- <div class="amountWrapper">
+                            <div class="craft__item--info-ingredientAmount"><span>2</span>/5</div>
+                        </div>
+                        <div class="amountWrapper">
+                            <div class="craft__item--info-ingredientAmount done"><span>7</span>/7</div>
+                        </div>
+                        <div class="amountWrapper">
+                            <div class="craft__item--info-ingredientAmount"><span>2</span>/5</div>
+                        </div>
+                        <div class="amountWrapper">
+                            <div class="craft__item--info-ingredientAmount"><span>2</span>/5</div>
+                        </div>
+                        <div class="amountWrapper">
+                            <div class="craft__item--info-ingredientAmount"><span>2</span>/5</div>
+                        </div> -->
+                    </div>
+                </div>
+                <div class="craft__btn--wrapper">
+                    <div class="craft__btn"></div>
+                </div>
+                <div class="craft__item--progressbarWrapper" style="display: none;">
+                    <div class="craft__item--progressbarContent">Chế tạo</div>
+                    <img src="./imgs/arrow.png" alt="" class="arrow">
+                    <svg viewBox="0 0 781 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.5162 5L5.43359 9.55862V28.4414L12.5162 33H767.933L775.015 28.4414V9.55862L767.933 5H12.5162Z" fill="#002229" fill-opacity="0.88"/>
+                        <g filter="url(#filter0_f_1524_10784)">
+                        <path d="M15.0163 5L5.59668 9.55862V28.4414L15.0163 33H766.095L775.514 28.4414V9.55862L766.095 5H15.0163Z" stroke="#00D6F3" stroke-width="2"/>
+                        </g>
+                        <path d="M15.0163 5L5.59668 9.55862V28.4414L15.0163 33H93.6205H766.095L775.515 28.4414V9.55862L766.095 5H93.6205H15.0163Z" stroke="#00D6F3"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M12.0112 3H47.5166L43.5166 7H13.1872L7.5166 10.6498V27.3502L13.1872 31H23.5166L27.5166 35H12.0112L3.5166 29.5326V8.46743L12.0112 3Z" fill="#ADFF00"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M767.022 35L721.517 35L725.517 31L765.846 31L771.517 27.3502L771.517 10.6498L765.846 7L755.517 7L751.517 3L767.022 3L775.517 8.46743L775.517 29.5326L767.022 35Z" fill="#ADFF00"/>
+                        <path class="progress__value progress__item--1" d="M24.2666 11H19.5166V27H24.2666V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--2" d="M33.0166 11H28.2666V27H33.0166V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--3" d="M41.7666 11H37.0166V27H41.7666V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--4" d="M50.5166 11H45.7666V27H50.5166V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--5" d="M59.2666 11H54.5166V27H59.2666V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--6" d="M68.0166 11H63.2666V27H68.0166V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--7" d="M76.7666 11H72.0166V27H76.7666V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--8" d="M85.5166 11H80.7666V27H85.5166V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--9" d="M94.2666 11H89.5166V27H94.2666V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--10" d="M103.017 11H98.2666V27H103.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--11" d="M111.767 11H107.017V27H111.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--12" d="M120.517 11H115.767V27H120.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--13" d="M129.267 11H124.517V27H129.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--14" d="M138.017 11H133.267V27H138.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--15" d="M146.767 11H142.017V27H146.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--16" d="M155.517 11H150.767V27H155.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--17" d="M164.267 11H159.517V27H164.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--18" d="M173.017 11H168.267V27H173.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--19" d="M181.767 11H177.017V27H181.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--20" d="M190.517 11H185.767V27H190.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--21" d="M199.267 11H194.517V27H199.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--22" d="M208.017 11H203.267V27H208.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--23" d="M216.767 11H212.017V27H216.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--24" d="M225.517 11H220.767V27H225.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--25" d="M234.267 11H229.517V27H234.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--26" d="M243.017 11H238.267V27H243.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--27" d="M251.767 11H247.017V27H251.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--28" d="M260.517 11H255.767V27H260.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--29" d="M269.267 11H264.517V27H269.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--30" d="M278.017 11H273.267V27H278.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--31" d="M286.767 11H282.017V27H286.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--32" d="M295.517 11H290.767V27H295.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--33" d="M304.267 11H299.517V27H304.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--34" d="M313.017 11H308.267V27H313.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--35" d="M321.767 11H317.017V27H321.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--36" d="M330.517 11H325.767V27H330.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--37" d="M339.267 11H334.517V27H339.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--38" d="M348.017 11H343.267V27H348.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--39" d="M356.767 11H352.017V27H356.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--40" d="M365.517 11H360.767V27H365.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--41" d="M374.267 11H369.517V27H374.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--42" d="M383.017 11H378.267V27H383.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--43" d="M391.767 11H387.017V27H391.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--44" d="M400.517 11H395.767V27H400.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--45" d="M409.267 11H404.517V27H409.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--46" d="M418.017 11H413.267V27H418.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--47" d="M426.767 11H422.017V27H426.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--48" d="M435.517 11H430.767V27H435.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--49" d="M444.267 11H439.517V27H444.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--50" d="M453.017 11H448.267V27H453.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--51" d="M461.767 11H457.017V27H461.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--52" d="M470.517 11H465.767V27H470.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--53" d="M479.267 11H474.517V27H479.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--54" d="M488.017 11H483.267V27H488.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--55" d="M496.767 11H492.017V27H496.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--56" d="M505.517 11H500.767V27H505.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--57" d="M514.267 11H509.517V27H514.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--58" d="M523.017 11H518.267V27H523.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--59" d="M531.767 11H527.017V27H531.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--60" d="M540.517 11H535.767V27H540.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--61" d="M549.267 11H544.517V27H549.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--62" d="M558.017 11H553.267V27H558.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--63" d="M566.767 11H562.017V27H566.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--64" d="M575.517 11H570.767V27H575.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--65" d="M584.267 11H579.517V27H584.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--66" d="M593.017 11H588.267V27H593.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--67" d="M601.767 11H597.017V27H601.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--68" d="M610.517 11H605.767V27H610.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--69" d="M619.267 11H614.517V27H619.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--70" d="M628.017 11H623.267V27H628.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--71" d="M636.767 11H632.017V27H636.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--72" d="M645.517 11H640.767V27H645.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--73" d="M654.267 11H649.517V27H654.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--74" d="M663.017 11H658.267V27H663.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--75" d="M671.767 11H667.017V27H671.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--76" d="M680.517 11H675.767V27H680.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--77" d="M689.267 11H684.517V27H689.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--78" d="M698.017 11H693.267V27H698.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--79" d="M706.767 11H702.017V27H706.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--80" d="M715.517 11H710.767V27H715.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--81" d="M724.267 11H719.517V27H724.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--82" d="M733.017 11H728.267V27H733.017V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--83" d="M741.767 11H737.017V27H741.767V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--84" d="M750.517 11H745.767V27H750.517V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <path class="progress__value progress__item--85" d="M759.267 11H754.517V27H759.267V11Z" fill="#00D6F3" fill-opacity="0.24"/>
+                        <defs>
+                        <filter id="filter0_f_1524_10784" x="0.59668" y="0" width="779.918" height="38" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                        <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                        <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+                        <feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_1524_10784"/>
+                        </filter>
+                        </defs>
+                    </svg>  
+                    <span class="progress__text progress__text--anim">70%</span>                      
+                </div>
+            </div>
+        </div>
+        <!-- <div class="craft__overlay">
+            <div class="craft__wrapper animate__animated animate__zoomIn">
+                <div class="craft__header">
+                    <div class="craft__modalHeader--content">chúc mừng bạn</div>
+                    <div class="craft__modalHeader--subContent">nhận được</div>
+                </div>
+                <div class="craft__award--item">
+                    <img src="./imgs/test.png" alt="" class="award__preview">
+                </div>
+                <img src="./imgs/earnItemBtn.png" alt="" class="earn__item--btn">
+            </div>
+        </div> -->
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js" integrity="sha512-3gJwYpMe3QewGELv8k/BX9vcqhryRdzRMxVfq6ngyWXwo03GFEzjsUm8Q7RZcHPHksttq7/GFoxjCVUjkjvPdw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Buzzer Evils Open Box</title>
+</head>
+<body>
+    <div id="container">
+        <div class="overlay" style="display: none;"></div>
+        <div class="openBox__congrats--overlay" style="display: none;">
+            <div class="openBox__congrats--wrapper animate__animated">
+                <div class="openBox__header">
+                    <div class="openBox__modalHeader--content">chúc mừng bạn</div>
+                    <div class="openBox__modalHeader--subContent">nhận được</div>
+                </div>
+                <div class="openBox__name--content">Item Name</div>
+                <div class="openBox__award--item epic">
+                    <img src="./imgs/test.png" alt="" class="award__preview">
+                </div>
+                <img src="./imgs/earnItemBtn.png" alt="" class="earn__item--btn">
+            </div>
+        </div>
+        <div class="wrapper">
+            <div class="openBox__topRight">
+                <div class="openBox__topRight--item-left animate__animated animate__fadeIn animate__delay-3s">
+                    <div class="user__name">hwan dep trai</div>
+                    <div class="user__account--wrapper">
+                        <div class="user__account--item">
+                            <div class="user__account--content" id="user-cash">$ 7,030</div>
+                            <img src="./imgs/ecoin.png" alt="" class="account__icon">
+                        </div>
+                        <div class="user__account--item">
+                            <div class="user__account--content" id="user-bank">$ 7,030</div>
+                            <img src="./imgs/cash.png" alt="" class="account__icon">
+                        </div>
+                    </div>
+                </div>
+                <div class="openBox__topRight--item-right animate__animated animate__fadeIn animate__delay-4s">
+                    <div class="avatar__border"></div>
+                    <img src="./imgs/avatar.png" alt="" class="avatar__user">
+                </div>
+            </div>
+            <div class="openBox__btn--wrapper">
+                <button class="openBox__btn animate__animated animate__fadeIn animate__delay-1s" id="premium-btn">premium box</button>
+                <button class="openBox__btn animate__animated animate__fadeIn animate__delay-3s" id="standard-btn">standard box</button>
+            </div>
+            <img src="./imgs/premiumBoxHeader.png" alt="" class="openBox__header--content animate__animated animate__fadeIn animate__delay-2s">
+            <div class="openBox__wrapper--body animate__animated animate__zoomIn" id="premiumBox">
+                <div class="row">
+                    <div class="openBox__item" id="boxVatPham" data-box="vatPham">
+                        <img src="./imgs/boxVatPham.png" alt="" class="box__icon">
+                        <div class="box__name">Box Vật Phẩm</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                    <div class="openBox__item" id="boxXe" data-box="xe">
+                        <img src="./imgs/boxXe.png" alt="" class="box__icon">
+                        <div class="box__name">Box Xe</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                    <div class="openBox__item" id="boxTienIngame" data-box="tienIngame">
+                        <img src="./imgs/boxTienIngame.png" alt="" class="box__icon">
+                        <div class="box__name">Box Tiền Ingame</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                    <div class="openBox__item" id="boxVuKhi" data-box="vuKhi">
+                        <img src="./imgs/boxVuKhi.png" alt="" class="box__icon">
+                        <div class="box__name">Box Vũ Khí</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="openBox__item" id="boxMayBay" data-box="mayBay">
+                        <img src="./imgs/boxMayBay.png" alt="" class="box__icon">
+                        <div class="box__name">Box Máy Bay</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                    <div class="openBox__item" id="boxTrangPhuc" data-box="trangPhuc">
+                        <img src="./imgs/boxTrangPhuc.png" alt="" class="box__icon">
+                        <div class="box__name">Box Trang Phục</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                    <div class="openBox__item" id="boxPet" data-box="pet">
+                        <img src="./imgs/boxPet.png" alt="" class="box__icon">
+                        <div class="box__name">Box PET</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                    <div class="openBox__item" id="boxSkinSung" data-box="skinSung">
+                        <img src="./imgs/boxSkinSung.png" alt="" class="box__icon">
+                        <div class="box__name">Box Skin Súng</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="openBox__item" id="boxVatLieu" data-box="vatLieu">
+                        <img src="./imgs/boxVatLieu.png" alt="" class="box__icon">
+                        <div class="box__name">Box Vật Liệu</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                </div>
+            </div>
+            <div class="openBox__wrapper--body animate__animated animate__zoomIn" id="standardBox" style="display: none;">
+                <div class="row">
+                    <div class="openBox__item" id="boxThuong1" data-box="thuong1">
+                        <img src="./imgs/boxThuong1.png" alt="" class="box__icon">
+                        <div class="box__name">Box Thường 1</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                    <div class="openBox__item" id="boxThuong2" data-box="thuong2">
+                        <img src="./imgs/boxThuong2.png" alt="" class="box__icon">
+                        <div class="box__name">Box Thường 2</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                    <div class="openBox__item" id="boxThuong3" data-box="thuong3">
+                        <img src="./imgs/boxThuong3.png" alt="" class="box__icon">
+                        <div class="box__name">Box Thường 3</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                    <div class="openBox__item" id="boxThuong4" data-box="thuong4">
+                        <img src="./imgs/boxThuong4.png" alt="" class="box__icon">
+                        <div class="box__name">Box Thường 4</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="openBox__item" id="boxThuong5" data-box="thuong5">
+                        <img src="./imgs/boxThuong5.png" alt="" class="box__icon">
+                        <div class="box__name">Box Thường 5</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                    <div class="openBox__item" id="boxThuong6" data-box="thuong6">
+                        <img src="./imgs/boxThuong6.png" alt="" class="box__icon">
+                        <div class="box__name">Box Thường 6</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                    <div class="openBox__item" id="boxThuong7" data-box="thuong7">
+                        <img src="./imgs/boxThuong7.png" alt="" class="box__icon">
+                        <div class="box__name">Box Thường 7</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                    <div class="openBox__item" id="boxThuong8" data-box="thuong8">
+                        <img src="./imgs/boxThuong8.png" alt="" class="box__icon">
+                        <div class="box__name">Box Thường 8</div>
+                        <div class="box__price">$5.000</div>
+                    </div>
+                </div>
+            </div>
+            <div class="openBox__wrapper--inner" data-box="" style="display: none;">
+                <img src="./imgs/returnBack.png" alt="" id="return-page" class="animate__animated animate__fadeInLeft">
+                <div class="openBox__wrapper--caseOpen ">
+                    <div class="openBox__center animate__animated animate__zoomIn">
+                        <div class="openBox__case--price">$3.000</div>
+                        <img src="./imgs/boxVatPham.png" alt="" class="box__preview">
+                        <div class="openBox__action">
+                            <div class="openBox__action--btn" id="open1Box-btn">mở box</div>
+                            <div class="openBox__action--btn" id="openFast-btn">mở nhanh</div>
+                        </div>
+                    </div>
+                    <div id="scrollingBox">
+                        <img src="./imgs/arrowHeader.png" alt="" class="arrowHeader animate__animated animate__fadeInDown">
+                        <div id="scrollBarItem">
+                            <!-- <div class="openBoxScroll__wrapper">
+                                <div class="openBox__case--item rare">
+                                    <img src="./imgs/test.png" alt="" class="case__preview">
+                                </div>
+                            </div> 
+                            <div class="openBoxScroll__wrapper">
+                                <div class="openBox__case--item rare">
+                                    <img src="./imgs/test.png" alt="" class="case__preview">
+                                </div>
+                            </div> 
+                            <div class="openBoxScroll__wrapper">
+                                <div class="openBox__case--item rare">
+                                    <img src="./imgs/test.png" alt="" class="case__preview">
+                                </div>
+                            </div> 
+                            <div class="openBoxScroll__wrapper">
+                                <div class="openBox__case--item rare">
+                                    <img src="./imgs/test.png" alt="" class="case__preview">
+                                </div>
+                            </div> 
+                            <div class="openBoxScroll__wrapper">
+                                <div class="openBox__case--item rare">
+                                    <img src="./imgs/test.png" alt="" class="case__preview">
+                                </div>
+                            </div> 
+                        </div> -->
+                        <!-- <div class="openBoxScroll__wrapper">
+                            <div class="openBox__case--item rare">
+                                <img src="./imgs/test.png" alt="" class="case__preview">
+                            </div>
+                        </div> -->
+                        
+                        <!-- <div class="openBox__case--item rare">
+                            <img src="./imgs/test.png" alt="" class="case__preview">
+                        </div>
+                        <div class="openBox__case--item epic">
+                            <img src="./imgs/test.png" alt="" class="case__preview">
+                        </div>
+                        <div class="openBox__case--item normal">
+                            <img src="./imgs/test.png" alt="" class="case__preview">
+                        </div>
+                        <div class="openBox__case--item rare">
+                            <img src="./imgs/test.png" alt="" class="case__preview">
+                        </div>
+                        <div class="openBox__case--item epic">
+                            <img src="./imgs/test.png" alt="" class="case__preview">
+                        </div>
+                        <div class="openBox__case--item normal">
+                            <img src="./imgs/test.png" alt="" class="case__preview">
+                        </div>
+                        <div class="openBox__case--item rare">
+                            <img src="./imgs/test.png" alt="" class="case__preview">
+                        </div>
+                        <div class="openBox__case--item epic">
+                            <img src="./imgs/test.png" alt="" class="case__preview">
+                        </div>
+                        <div class="openBox__case--item normal">
+                            <img src="./imgs/test.png" alt="" class="case__preview">
+                        </div> -->
+                    </div>
+                </div>
+                <div class="openBox__description--wrapper">
+                    <div class="openBox__description--left">
+                        <div class="openBox__description--header animate__animated animate__fadeInLeft">Vật phẩm có thể mở được:</div>
+                        <div class="openBox__description--list">
+                            <div class="openBox__description--row">
+                                <div class="openBox__description--item epic animate__animated animate__fadeIn animate__delay-2s">
+                                    <img src="./imgs/test.png" alt="" class="desc__preview">
+                                    <div class="openBox__description--name">item name</div>
+                                </div>
+                                <div class="openBox__description--item epic animate__animated animate__fadeIn animate__delay-3s">
+                                    <img src="./imgs/test.png" alt="" class="desc__preview">
+                                    <div class="openBox__description--name">item name</div>
+                                </div>
+                                <div class="openBox__description--item epic animate__animated animate__fadeIn animate__delay-4s">
+                                    <img src="./imgs/test.png" alt="" class="desc__preview">
+                                    <div class="openBox__description--name">item name</div>
+                                </div>
+                                <div class="openBox__description--item rare animate__animated animate__fadeIn animate__delay-5s">
+                                    <img src="./imgs/test.png" alt="" class="desc__preview">
+                                    <div class="openBox__description--name">item name</div>
+                                </div>
+                                <div class="openBox__description--item rare animate__animated animate__fadeIn animate__delay-6s">
+                                    <img src="./imgs/test.png" alt="" class="desc__preview">
+                                    <div class="openBox__description--name">item name</div>
+                                </div>
+                                <div class="openBox__description--item rare animate__animated animate__fadeIn animate__delay-7s">
+                                    <img src="./imgs/test.png" alt="" class="desc__preview">
+                                    <div class="openBox__description--name">item name</div>
+                                </div>
+                                <div class="openBox__description--item rare animate__animated animate__fadeIn animate__delay-8s">
+                                    <img src="./imgs/test.png" alt="" class="desc__preview">
+                                    <div class="openBox__description--name">item name</div>
+                                </div>
+                            </div>
+                            <div class="openBox__description--row">
+                                <div class="openBox__description--item rare animate__animated animate__fadeIn animate__delay-9s">
+                                    <img src="./imgs/test.png" alt="" class="desc__preview">
+                                    <div class="openBox__description--name">item name</div>
+                                </div>
+                                <div class="openBox__description--item rare animate__animated animate__fadeIn animate__delay-10s">
+                                    <img src="./imgs/test.png" alt="" class="desc__preview">
+                                    <div class="openBox__description--name">item name</div>
+                                </div>
+                                <div class="openBox__description--item normal animate__animated animate__fadeIn animate__delay-11s">
+                                    <img src="./imgs/test.png" alt="" class="desc__preview">
+                                    <div class="openBox__description--name">item name</div>
+                                </div>
+                                <div class="openBox__description--item normal animate__animated animate__fadeIn animate__delay-12s">
+                                    <img src="./imgs/test.png" alt="" class="desc__preview">
+                                    <div class="openBox__description--name">item name</div>
+                                </div>
+                                <div class="openBox__description--item normal animate__animated animate__fadeIn animate__delay-13s">
+                                    <img src="./imgs/test.png" alt="" class="desc__preview">
+                                    <div class="openBox__description--name">item name</div>
+                                </div>
+                                <div class="openBox__description--item normal animate__animated animate__fadeIn animate__delay-14s">
+                                    <img src="./imgs/test.png" alt="" class="desc__preview">
+                                    <div class="openBox__description--name">item name</div>
+                                </div>
+                                <div class="openBox__description--item normal animate__animated animate__fadeIn animate__delay-15s">
+                                    <img src="./imgs/test.png" alt="" class="desc__preview">
+                                    <div class="openBox__description--name">item name</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="openBox__description--split animate__animated animate__fadeIn animate__delay-16s"></div>
+                    <div class="openBox__epicInfo--wrapper animate__animated animate__fadeInRight animate__delay-17s">
+                        <div class="openBox__epicInfo--name">item name</div>
+                        <img src="./imgs/test.png" alt="" class="epic__preview">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.1/gsap.min.js" integrity="sha512-qF6akR/fsZAB4Co1QDDnUXWnaQseLGXoniuSuSlPQK6+aWhlMZcHzkasCSlnWoe+TJuudlka1/IQ01Dnhgq95g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js" integrity="sha512-3gJwYpMe3QewGELv8k/BX9vcqhryRdzRMxVfq6ngyWXwo03GFEzjsUm8Q7RZcHPHksttq7/GFoxjCVUjkjvPdw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js" integrity="sha512-57oZ/vW8ANMjR/KQ6Be9v/+/h6bq9/l3f0Oc7vn6qMqyhvPd1cvKBRWWpzu0QoneImqr2SkmO4MSqU+RpHom3Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <title>Buzzer Evils Item Shop</title>
+</head>
+<body>
+    <div id="container">
+        <div class="itemShop__wrapper">
+            <div class="itemShop__topRight">
+                <div class="itemShop__topRight--item-left animate__animated animate__fadeIn animate__delay-6s">
+                    <div class="user__name">hwan dep trai</div>
+                    <div class="user__account--wrapper">
+                        <div class="user__account--item">
+                            <div class="user__account--content" id="user-cash">$ 7,030</div>
+                            <img src="./imgs/ecoin.png" alt="" class="account__icon">
+                        </div>
+                        <div class="user__account--item">
+                            <div class="user__account--content" id="user-bank">$ 7,030</div>
+                            <img src="./imgs/cash.png" alt="" class="account__icon">
+                        </div>
+                    </div>
+                </div>
+                <div class="itemShop__topRight--item-right animate__animated animate__fadeIn animate__delay-8s">
+                    <div class="avatar__border"></div>
+                    <img src="./imgs/avatar.png" alt="" class="avatar__user">
+                </div>
+            </div>
+            <div class="itemShop__btn--wrapper">
+                <button class="itemShop__btn animate__animated animate__fadeIn" id="ecoin-btn">e-coin shop</button>
+                <button class="itemShop__btn animate__animated animate__fadeIn animate__delay-2s" id="weekly-btn">weekly shop</button>
+                <button class="itemShop__btn animate__animated animate__fadeIn animate__delay-4s" id="ingame-btn">ingame shop</button>
+            </div>
+            <div class="itemShop__body">
+                <div class="itemShop__right">
+                    <div class="itemShop__right--header animate__animated animate__fadeIn animate__delay-10s">e-coin shop</div>
+                    <div class="itemShop__right--list animate__animated animate__fadeIn animate__delay-12s">
+                        <!-- <div class="row">
+                            <div class="itemShop__item">
+                                <div class="itemShop__product--header">
+                                    <div class="itemShop__product--name">rìu sắt</div>
+                                    <div class="itemShop__product--weight-info">
+                                        <div class="weight__count"><span>0.8</span> kg</div>
+                                        <img src="./imgs/bag.png" alt="" class="weight__icon">
+                                    </div>
+                                </div>
+                                <div class="itemShop__product--preview">
+                                    <img src="./imgs/items/axe.png" alt="" class="product__preview">
+                                </div>
+                                <div class="itemShop__product--price">$3,000</div>
+                                <div class="itemShop__product--discountWrapper">
+                                    <div class="itemShop__product--discountContent">30%</div>
+                                </div>
+                                <div class="itemShop__product--btn">thêm vào giỏ</div>
+                            </div>
+                            <div class="itemShop__item">
+                                <div class="itemShop__product--header">
+                                    <div class="itemShop__product--name">xẻng ngắn</div>
+                                    <div class="itemShop__product--weight-info">
+                                        <div class="weight__count"><span>1</span> kg</div>
+                                        <img src="./imgs/bag.png" alt="" class="weight__icon">
+                                    </div>
+                                </div>
+                                <div class="itemShop__product--preview">
+                                    <img src="./imgs/items/EntrenchingTool.png" alt="" class="product__preview">
+                                </div>
+                                <div class="itemShop__product--price">$3,000</div>
+                                <div class="itemShop__product--btn">thêm vào giỏ</div>
+                            </div>
+                            <div class="itemShop__item">
+                                <div class="itemShop__product--header">
+                                    <div class="itemShop__product--name">rìu sắt</div>
+                                    <div class="itemShop__product--weight-info">
+                                        <div class="weight__count"><span>0.8</span> kg</div>
+                                        <img src="./imgs/bag.png" alt="" class="weight__icon">
+                                    </div>
+                                </div>
+                                <div class="itemShop__product--preview">
+                                    <img src="./imgs/items/axe.png" alt="" class="product__preview">
+                                </div>
+                                <div class="itemShop__product--price">$3,000</div>
+                                <div class="itemShop__product--btn">thêm vào giỏ</div>
+                            </div>
+                            <div class="itemShop__item">
+                                <div class="itemShop__product--header">
+                                    <div class="itemShop__product--name">xẻng ngắn</div>
+                                    <div class="itemShop__product--weight-info">
+                                        <div class="weight__count"><span>1</span> kg</div>
+                                        <img src="./imgs/bag.png" alt="" class="weight__icon">
+                                    </div>
+                                </div>
+                                <div class="itemShop__product--preview">
+                                    <img src="./imgs/items/EntrenchingTool.png" alt="" class="product__preview">
+                                </div>
+                                <div class="itemShop__product--price">$3,000</div>
+                                <div class="itemShop__product--btn">thêm vào giỏ</div>
+                            </div>
+                        </div> -->
+                    </div>
+                </div>
+                <div class="itemShop__left">
+                    <div class="itemShop__left--topEles animate__animated animate__fadeIn animate__delay-14s">
+                        <div class="itemShop__desc--header">rìu sắt</div>
+                        <div class="itemShop__desc--content">Mô tả:</div>
+                        <div class="itemShop__desc--subContent">Lorem ipsum dolor sit amet, lorem ipsum dolor sit amet, lorem ipsum dolor sit amet...</div>
+                    </div>
+                    <div class="itemShop__bottom--Eles animate__animated animate__fadeIn animate__delay-16s">
+                        <div class="itemShop__cart--header">
+                            <img src="./imgs/cartHeader.png" alt="">
+                        </div>
+                        <div class="itemShop__cart--list">
+                            <!-- <div class="itemShop__cart--item">
+                                <div class="itemShop__cart--item-preview">
+                                    <img src="./imgs/items/axe.png" alt="" class="cart__item--preview">
+                                </div>
+                                <div class="itemShop__cart--item-name">
+                                    <p>rìu sắt</p>
+                                </div>
+                                <div class="itemShop__cart--item-action">
+                                    <div class="itemShop__cart--item-count">x1</div>
+                                    <div class="itemShop__cart--item-price">$1.000</div>
+                                    <div class="itemShop__cart--item-btn">
+                                        <div class="itemShop__cart--btn" id="cart-remove">
+                                            <img src="./imgs/remove.png" alt="">
+                                        </div>
+                                        <div class="itemShop__cart--btn" id="cart-add">
+                                            <img src="./imgs/add.png" alt="">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="itemShop__cart--item">
+                                <div class="itemShop__cart--item-preview">
+                                    <img src="./imgs/items/axe.png" alt="" class="cart__item--preview">
+                                </div>
+                                <div class="itemShop__cart--item-name">
+                                    <p>rìu sắt</p>
+                                </div>
+                                <div class="itemShop__cart--item-action">
+                                    <div class="itemShop__cart--item-count">x1</div>
+                                    <div class="itemShop__cart--item-price">$1.000</div>
+                                    <div class="itemShop__cart--item-btn">
+                                        <div class="itemShop__cart--btn" id="cart-remove">
+                                            <img src="./imgs/remove.png" alt="">
+                                        </div>
+                                        <div class="itemShop__cart--btn" id="cart-add">
+                                            <img src="./imgs/add.png" alt="">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="itemShop__cart--item">
+                                <div class="itemShop__cart--item-preview">
+                                    <img src="./imgs/items/axe.png" alt="" class="cart__item--preview">
+                                </div>
+                                <div class="itemShop__cart--item-name">
+                                    <p>rìu sắt</p>
+                                </div>
+                                <div class="itemShop__cart--item-action">
+                                    <div class="itemShop__cart--item-count">x1</div>
+                                    <div class="itemShop__cart--item-price">$1.000</div>
+                                    <div class="itemShop__cart--item-btn">
+                                        <div class="itemShop__cart--btn" id="cart-remove">
+                                            <img src="./imgs/remove.png" alt="">
+                                        </div>
+                                        <div class="itemShop__cart--btn" id="cart-add">
+                                            <img src="./imgs/add.png" alt="">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div> -->
+                        </div>
+                        <div class="itemShop__cart--action">
+                            <div class="itemShop__cart--action-left">
+                                <div class="itemShop__cart--action-totalHeader">Tổng đơn:</div>
+                                <div class="itemShop__cart--total">$7,030</div>
+                            </div>
+                            <div class="itemShop__cart--action-right">
+                                <div class="itemShop__cart--action-btn" id="buy-item">mua</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js" integrity="sha512-pumBsjNRGGqkPzKHndZMaAG+bir374sORyzM3uulLV14lN5LyykqNk8eEeUlUkB3U0M4FApyaHraT65ihJhDpQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./app.js"></script>
+</body>
+</html>

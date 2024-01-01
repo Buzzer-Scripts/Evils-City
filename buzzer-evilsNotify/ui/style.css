@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed&display=swap');
+
+* {
+    -webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+:root {
+    --main-font-transform: uppercase;
+    --main-light-font: 400;
+    --main-bold-font: 700;
+    --main-white-color: #FFFFFF;
+    --main-normal-style: normal;
+    --main-shadow-font: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    --main-box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    --overlay-multiplier: 1;
+}
+
+html {
+    font-size: 62.5%;
+    z-index: 99999;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    /* background-color: black; */
+}
+
+.notify__container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+.notify__wrapper {
+    max-width: 21vw;
+    min-height: 6.4vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 3vh 2.8vw;
+    text-align: center;
+    gap: .8vh;
+    margin: 23vh 0 0 103vw;
+    margin-bottom: 1vh;
+    line-height: 2.15vh;
+    zoom: .8;
+}
+
+.notify__icon {
+    height: 2.6vh;
+}
+
+.notify__message {
+    margin-top: .14vh;
+    font-size: 1.4vh;
+    font-weight: var(--main-bold-font);
+    color: var(--main-white-color);
+}
+
+.success {
+    background: url("./imgs/successBorder.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.info {
+    background: url("./imgs/infoBorder.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.warning {
+    background: url("./imgs/warningBorder.png") center center no-repeat;
+    background-size: 100% 100%;
+}
+
+.error {
+    background: url("./imgs/errorBorder.png") center center no-repeat;
+    background-size: 100% 100%;
+}
