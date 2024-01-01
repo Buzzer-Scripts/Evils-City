@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="./style.css">
+    <title>Buzzer Car Shop</title>
+    <style>
+        .swiper {
+            width: 100%;
+            height: 100%;
+        }
+
+        .swiper-slide {
+            width: 100%;
+            height: 100%;
+            z-index: 9999999 !important;
+            position: relative;
+        }
+
+        .swiper-pagination {
+            z-index: -2 !important;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div class="carShop__wrapper">
+            <div class="carShop__topLeft">
+                <div class="carShop__topLeft--item-left animate__animated animate__fadeIn">
+                    <div class="carShop__topLeft--item-content">xe mới</div>
+                    <img src="./imgs/dropDownIcon.png" alt="" class="dropDown__icon">
+                </div>
+                <input class="carShop__topLeft--item-right animate__animated animate__fadeIn animate__delay-2s" type="text" name="carInput" placeholder="nhập tên xe...">
+                <img src="./imgs/searchIcon.png" alt="" class="search__icon animate__animated animate__fadeIn animate__delay-2s">
+            </div>
+            <div class="carShop__topRight">
+                <div class="carShop__topRight--item-left animate__animated animate__fadeIn animate__delay-8s">
+                    <div class="user__name">hwan dep trai</div>
+                    <div class="user__account--wrapper">
+                        <div class="user__account--item">
+                            <div class="user__account--content" id="user-cash">$ 7,030</div>
+                            <img src="./imgs/ecoin.png" alt="" class="account__icon">
+                        </div>
+                        <div class="user__account--item">
+                            <div class="user__account--content" id="user-bank">$ 7,030</div>
+                            <img src="./imgs/cash.png" alt="" class="account__icon">
+                        </div>
+                    </div>
+                </div>
+                <div class="carShop__topRight--item-right animate__animated animate__fadeIn animate__delay-10s">
+                    <div class="avatar__border"></div>
+                    <img src="./imgs/avatar.png" alt="" class="avatar__user">
+                </div>
+            </div>
+            <div class="carShop__btn--wrapper">
+                <button class="carShop__btn animate__animated animate__fadeIn animate__delay-4s" id="ecoin-btn">e-coin shop</button>
+                <button class="carShop__btn animate__animated animate__fadeIn animate__delay-6s" id="ingame-btn">ingame shop</button>
+            </div>
+            <div class="carShop__preview--middle">
+                <div class="brand__logo animate__animated animate__fadeIn animate__delay-8s">
+                    <img src="./imgs/logo.png" alt="" class="car__brand">
+                </div>
+                <img src="./imgs/circleGround.png" alt="" class="circle__ground">
+                <img src="" alt="" class="car__preview animate__animated animate__fadeIn animate__delay-14s">
+                <div class="maxSpeed__container">
+                    <div class="maxSpeed__border animate__animated animate__fadeInLeft animate__delay-12s">
+                        <div class="car__preview--mainContent car__preview--maxspeed">450</div>
+                        <div class="car__preview--subContent">km/h</div>
+                    </div>
+                </div>
+                <div class="durabilityFuel__container">
+                    <div class="durabilityFuel__border animate__animated animate__fadeInLeft animate__delay-12s">
+                        <div class="car__preview--contentItem">
+                            <div class="car__preview--mainContent">100</div>
+                            <div class="car__preview--subContent">%</div>
+                        </div>
+                        <div class="car__preview--contentItem">
+                            <div class="car__preview--mainContent car__preview--fuelmax">60</div>
+                            <div class="car__preview--subContent">l</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carAmount__container">
+                    <div class="carAmount__border animate__animated animate__fadeInRight animate__delay-18s">
+                        <div class="car__preview--mainContent car__preview--stock">2</div>
+                        <div class="car__preview--subContent car__preview--maxstock">/10</div>
+                    </div>
+                </div>
+                <div class="speedUp__container">
+                    <div class="speedUp__border animate__animated animate__fadeInRight animate__delay-18s">
+                        <div class="speedUp__content--wrapper">
+                            <div class="car__preview--mainContent car__preview--timeboost">2</div>
+                            <div class="car__preview--subContent">giây</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carShop__buy--action">
+                    <div class="carShop__buy--priceWrapper animate__animated animate__zoomIn animate__delay-14s">
+                        <div class="carShop__buy--price">$3.000</div>
+                        <img src="./imgs/ecoin.png" alt="" class="carShop__buy--icon">
+                    </div>
+                    <button class="carShop__buy--btn animate__animated animate__zoomIn animate__delay-16s">mua xe</button>
+                </div>
+            </div>
+            <div class="carShop__type--list">
+                <div class="carShop__type--item animate__animated animate__fadeInRight animate__delay-36s">áo</div>
+                <div class="carShop__type--item animate__animated animate__fadeInRight animate__delay-34s">áo khoác</div>
+                <div class="carShop__type--item animate__animated animate__fadeInRight animate__delay-32s">quần</div>
+                <div class="carShop__type--item animate__animated animate__fadeInRight animate__delay-30s">nón</div>
+                <div class="carShop__type--item animate__animated animate__fadeInRight animate__delay-28s">kính</div>
+                <div class="carShop__type--item animate__animated animate__fadeInRight animate__delay-26s">khuyên tai</div>
+                <div class="carShop__type--item animate__animated animate__fadeInRight animate__delay-24s">mặt nạ</div>
+                <div class="carShop__type--item animate__animated animate__fadeInRight animate__delay-22s">phụ kiện</div>
+                <div class="carShop__type--item animate__animated animate__fadeInRight animate__delay-20s">giày dép</div>
+                <div class="carShop__type--item animate__animated animate__fadeInRight animate__delay-18s">balo</div>
+            </div>
+            <div class="carShop__list--container">
+                <div class="carShop__list animate__animated animate__fadeIn animate__delay-30s">
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper" id="cars-list">
+                            <!-- <div class="swiper-slide">
+                                <div class="carShop__item">
+                                    <div class="carShop__top--content">
+                                        <div class="carShop__top--name">car name</div>
+                                        <div class="carShop__top--price">$3.000</div>
+                                    </div>
+                                    <div class="carShop__preview">
+                                        <img src="./imgs/carImages/Baller4.png" alt="" class="carShop__preview--img">
+                                    </div>
+                                    <div class="carShop__exchange--wrapper">
+                                        <div class="carShop__exchange--content">02</div>
+                                        <img src="./imgs/exchangeIcon.png" alt="">
+                                    </div>
+                                    <div class="carShop__try--btn">thử xe</div>
+                                </div>
+                                <div class="carShop__item">
+                                    <div class="carShop__top--content">
+                                        <div class="carShop__top--name">car name</div>
+                                        <div class="carShop__top--price">$3.000</div>
+                                    </div>
+                                    <div class="carShop__preview">
+                                        <img src="./imgs/carImages/Baller4.png" alt="" class="carShop__preview--img">
+                                    </div>
+                                    <div class="carShop__exchange--wrapper">
+                                        <div class="carShop__exchange--content">02</div>
+                                        <img src="./imgs/exchangeIcon.png" alt="">
+                                    </div>
+                                    <div class="carShop__try--btn">thử xe</div>
+                                </div>
+                                <div class="carShop__item">
+                                    <div class="carShop__top--content">
+                                        <div class="carShop__top--name">car name</div>
+                                        <div class="carShop__top--price">$3.000</div>
+                                    </div>
+                                    <div class="carShop__preview">
+                                        <img src="./imgs/carImages/Baller4.png" alt="" class="carShop__preview--img">
+                                    </div>
+                                    <div class="carShop__exchange--wrapper">
+                                        <div class="carShop__exchange--content">02</div>
+                                        <img src="./imgs/exchangeIcon.png" alt="">
+                                    </div>
+                                    <div class="carShop__try--btn">thử xe</div>
+                                </div>
+                                <div class="carShop__item">
+                                    <div class="carShop__top--content">
+                                        <div class="carShop__top--name">car name</div>
+                                        <div class="carShop__top--price">$3.000</div>
+                                    </div>
+                                    <div class="carShop__preview">
+                                        <img src="./imgs/carImages/Baller4.png" alt="" class="carShop__preview--img">
+                                    </div>
+                                    <div class="carShop__exchange--wrapper">
+                                        <div class="carShop__exchange--content">02</div>
+                                        <img src="./imgs/exchangeIcon.png" alt="">
+                                    </div>
+                                    <div class="carShop__try--btn">thử xe</div>
+                                </div>
+                                <div class="carShop__item">
+                                    <div class="carShop__top--content">
+                                        <div class="carShop__top--name">car name</div>
+                                        <div class="carShop__top--price">$3.000</div>
+                                    </div>
+                                    <div class="carShop__preview">
+                                        <img src="./imgs/carImages/Baller4.png" alt="" class="carShop__preview--img">
+                                    </div>
+                                    <div class="carShop__exchange--wrapper">
+                                        <div class="carShop__exchange--content">02</div>
+                                        <img src="./imgs/exchangeIcon.png" alt="">
+                                    </div>
+                                    <div class="carShop__try--btn">thử xe</div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="carShop__item">
+                                    <div class="carShop__top--content">
+                                        <div class="carShop__top--name">car name</div>
+                                        <div class="carShop__top--price">$3.000</div>
+                                    </div>
+                                    <div class="carShop__preview">
+                                        <img src="./imgs/carImages/Baller4.png" alt="" class="carShop__preview--img">
+                                    </div>
+                                    <div class="carShop__exchange--wrapper">
+                                        <div class="carShop__exchange--content">02</div>
+                                        <img src="./imgs/exchangeIcon.png" alt="">
+                                    </div>
+                                    <div class="carShop__try--btn">thử xe</div>
+                                </div>
+                                <div class="carShop__item">
+                                    <div class="carShop__top--content">
+                                        <div class="carShop__top--name">car name</div>
+                                        <div class="carShop__top--price">$3.000</div>
+                                    </div>
+                                    <div class="carShop__preview">
+                                        <img src="./imgs/carImages/Baller4.png" alt="" class="carShop__preview--img">
+                                    </div>
+                                    <div class="carShop__exchange--wrapper">
+                                        <div class="carShop__exchange--content">02</div>
+                                        <img src="./imgs/exchangeIcon.png" alt="">
+                                    </div>
+                                    <div class="carShop__try--btn">thử xe</div>
+                                </div>
+                                <div class="carShop__item">
+                                    <div class="carShop__top--content">
+                                        <div class="carShop__top--name">car name</div>
+                                        <div class="carShop__top--price">$3.000</div>
+                                    </div>
+                                    <div class="carShop__preview">
+                                        <img src="./imgs/carImages/Baller4.png" alt="" class="carShop__preview--img">
+                                    </div>
+                                    <div class="carShop__exchange--wrapper">
+                                        <div class="carShop__exchange--content">02</div>
+                                        <img src="./imgs/exchangeIcon.png" alt="">
+                                    </div>
+                                    <div class="carShop__try--btn">thử xe</div>
+                                </div>
+                                <div class="carShop__item">
+                                    <div class="carShop__top--content">
+                                        <div class="carShop__top--name">car name</div>
+                                        <div class="carShop__top--price">$3.000</div>
+                                    </div>
+                                    <div class="carShop__preview">
+                                        <img src="./imgs/carImages/Baller4.png" alt="" class="carShop__preview--img">
+                                    </div>
+                                    <div class="carShop__exchange--wrapper">
+                                        <div class="carShop__exchange--content">02</div>
+                                        <img src="./imgs/exchangeIcon.png" alt="">
+                                    </div>
+                                    <div class="carShop__try--btn">thử xe</div>
+                                </div>
+                                <div class="carShop__item">
+                                    <div class="carShop__top--content">
+                                        <div class="carShop__top--name">car name</div>
+                                        <div class="carShop__top--price">$3.000</div>
+                                    </div>
+                                    <div class="carShop__preview">
+                                        <img src="./imgs/carImages/Baller4.png" alt="" class="carShop__preview--img">
+                                    </div>
+                                    <div class="carShop__exchange--wrapper">
+                                        <div class="carShop__exchange--content">02</div>
+                                        <img src="./imgs/exchangeIcon.png" alt="">
+                                    </div>
+                                    <div class="carShop__try--btn">thử xe</div>
+                                </div>
+                            </div> -->
+                        </div>
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+            </div>
+        </div>
+        <div class="carShop__request--container" id="carShop-request">
+            <div class="carShop__request--wrapper animate__animated animate__fadeInDown">
+              <h3>
+                bạn có chắc muốn mời người chơi
+                <span class="hightlight-name">{hwan}</span> ra khỏi gang?
+              </h3>
+              <div class="carShop__request--subContent">
+                <img src="./imgs/smallArrow.png" alt="" class="arrow__icon" />
+                <div class="carShop__request--content">
+                  Trong vòng 24h, bạn không thể xét duyệt
+                  <span class="hightlight-name">hwan</span> vào gang
+                </div>
+              </div>
+              <div class="carShop__request--btnAction">
+                <button class="carShop__request--btn btn__danger">hủy</button>
+                <button class="carShop__request--btn btn__success">đồng ý</button>
+              </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js" integrity="sha512-pumBsjNRGGqkPzKHndZMaAG+bir374sORyzM3uulLV14lN5LyykqNk8eEeUlUkB3U0M4FApyaHraT65ihJhDpQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./swiper-bundle.min.js"></script>
+    <script src="./app.js"></script>
+    <script type="text/javascript">
+        var swiper = new Swiper(".mySwiper", {
+            spaceBetween: 20,
+            mousewheel: true,
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+    </script>
+</body>
+</html>
