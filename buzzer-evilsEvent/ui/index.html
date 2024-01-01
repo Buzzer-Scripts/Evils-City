@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Buzzer Evils Event</title>
+</head>
+<body>
+    <div id="container">
+        <div class="wrapper">
+            <div class="onlineEvent__btn--wrapper">
+                <button class="onlineEvent__btn animate__animated animate__fadeIn" id="nhiemVu-btn">nhiệm vụ</button>
+                <button class="onlineEvent__btn animate__animated animate__fadeIn animate__delay-4s" id="diemThuong-btn">điểm thưởng</button>
+            </div>
+            <img src="./imgs/nhiemVuHeader.png" alt="" class="onlineEvent__header--content animate__animated animate__fadeIn animate__delay-2s">
+            <div class="onlineEvent__mission--container animate__animated animate__zoomIn">
+                <div class="onlineEvent__dailyQuest--wrapper">
+                    <img src="./imgs/nhiemVuNgayBadge.png" alt="" class="badge__img" style="margin-top: -3.5vh;">
+                    <div class="onlineEvent__dailyQuest--listWrapper">
+                        <div class="onlineEvent__dailyQuest--list">
+                            <div class="dailyQuest__wrapper--item">
+                                <div class="onlineEvent__dailyQuest--item done">
+                                    <div class="onlineEvent__dailyQuest--header">đào đá</div>
+                                    <img src="./imgs/icons/daoda.png" alt="" class="dailyQuest__icon">
+                                    <div class="onlineEvent__dailyQuest--content">Số lần: <span class="current">10</span><span>/</span><span class="max">10</span></div>
+                                    <div class="onlineEvent__action--btn">hoàn thành</div>
+                                </div>
+                            </div>
+                            <div class="dailyQuest__wrapper--item">
+                                <div class="onlineEvent__dailyQuest--item">
+                                    <div class="onlineEvent__dailyQuest--header">tiều phu</div>
+                                    <img src="./imgs/icons/tieuphu.png" alt="" class="dailyQuest__icon">
+                                    <div class="onlineEvent__dailyQuest--content">Số lần: <span class="current">5</span><span>/</span><span class="max">10</span></div>
+                                    <div class="onlineEvent__action--btn">đang làm</div>
+                                </div>
+                            </div>
+                            <div class="dailyQuest__wrapper--item">
+                                <div class="onlineEvent__dailyQuest--item">
+                                    <div class="onlineEvent__dailyQuest--header">tiều phu</div>
+                                    <img src="./imgs/icons/tieuphu.png" alt="" class="dailyQuest__icon">
+                                    <div class="onlineEvent__dailyQuest--content">Số lần: <span class="current">5</span><span>/</span><span class="max">10</span></div>
+                                    <div class="onlineEvent__action--btn">đang làm</div>
+                                </div>
+                            </div>
+                            <div class="dailyQuest__wrapper--item">
+                                <div class="onlineEvent__dailyQuest--item">
+                                    <div class="onlineEvent__dailyQuest--header">tiều phu</div>
+                                    <img src="./imgs/icons/tieuphu.png" alt="" class="dailyQuest__icon">
+                                    <div class="onlineEvent__dailyQuest--content">Số lần: <span class="current">5</span><span>/</span><span class="max">10</span></div>
+                                    <div class="onlineEvent__action--btn">đang làm</div>
+                                </div>
+                            </div>
+                            <div class="dailyQuest__wrapper--item">
+                                <div class="onlineEvent__dailyQuest--item">
+                                    <div class="onlineEvent__dailyQuest--header">tiều phu</div>
+                                    <img src="./imgs/icons/tieuphu.png" alt="" class="dailyQuest__icon">
+                                    <div class="onlineEvent__dailyQuest--content">Số lần: <span class="current">5</span><span>/</span><span class="max">10</span></div>
+                                    <div class="onlineEvent__action--btn">đang làm</div>
+                                </div>
+                            </div>
+                            <div class="dailyQuest__wrapper--item">
+                                <div class="onlineEvent__dailyQuest--item">
+                                    <div class="onlineEvent__dailyQuest--header">tiều phu</div>
+                                    <img src="./imgs/icons/tieuphu.png" alt="" class="dailyQuest__icon">
+                                    <div class="onlineEvent__dailyQuest--content">Số lần: <span class="current">5</span><span>/</span><span class="max">10</span></div>
+                                    <div class="onlineEvent__action--btn">đang làm</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="onlineEvent__limitTimeQuest--wrapper">
+                    <img src="./imgs/nhiemVuHanGioBadge.png" alt="" class="badge__img">
+                    <div class="onlineEvent__limitTimeQuest--listWrapper">
+                        <div class="onlineEvent__limitTimeQuest--list">
+                            <div class="limitTimeQuest__wrapper--item">
+                                <div class="onlineEvent__limitTimeQuest--item done">
+                                    <div class="onlineEvent__limitTimeQuest--content">thanh trừng</div>
+                                    <div class="onlineEvent__limitTimeQuest--sub">
+                                        <div class="onlineEvent__limitTimeQuest--subHeader">thời gian</div>
+                                        <div class="onlineEvent__limitTimeQuest--subContent">16:30 - 17:30</div>
+                                        <img src="./imgs/icons/thanhtrung.png" alt="" class="hanGio__icon">
+                                        <div class="onlineEvent__limitTimeQuest--action">kết thúc</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="limitTimeQuest__wrapper--item">
+                                <div class="onlineEvent__limitTimeQuest--item">
+                                    <div class="onlineEvent__limitTimeQuest--content">chiếm đóng</div>
+                                    <div class="onlineEvent__limitTimeQuest--sub">
+                                        <div class="onlineEvent__limitTimeQuest--subHeader">thời gian</div>
+                                        <div class="onlineEvent__limitTimeQuest--subContent">16:30 - 17:30</div>
+                                        <img src="./imgs/icons/chiemdong.png" alt="" class="hanGio__icon">
+                                        <div class="onlineEvent__limitTimeQuest--action">tham gia</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="limitTimeQuest__wrapper--item">
+                                <div class="onlineEvent__limitTimeQuest--item">
+                                    <div class="onlineEvent__limitTimeQuest--content">đấu giá</div>
+                                    <div class="onlineEvent__limitTimeQuest--sub">
+                                        <div class="onlineEvent__limitTimeQuest--subHeader">thời gian</div>
+                                        <div class="onlineEvent__limitTimeQuest--subContent">16:30 - 17:30</div>
+                                        <img src="./imgs/icons/daugia.png" alt="" class="hanGio__icon">
+                                        <div class="onlineEvent__limitTimeQuest--action">tham gia</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="onlineEvent__footer--wrapper">
+                    <div class="splitBar"></div>
+                    <div class="onlineEvent__description--wrapper">
+                        <div class="onlineEvent__missionDescript--wrapper">
+                            <div class="onlineEvent__missionDescript--header">mô tả:</div>
+                            <div class="onlineEvent__missionDescript--subContent">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</div>
+                        </div>
+                        <div class="onlineEvent__missionTodo--wrapper">
+                            <div class="onlineEvent__missionDescript--header">thu nhập:</div>
+                            <div class="onlineEvent__missionTodo--list">
+                                <div class="onlineEvent__missionTodo--itemWrapper">
+                                    <div class="onlineEvent__missionTodo--item">
+                                        <div class="onlineEvent__missionTodo--itemName">Hello</div>
+                                    </div>
+                                    <div class="onlineEvent__missionTodo-count">2/10</div>
+                                </div>
+                                <div class="onlineEvent__missionTodo--itemWrapper">
+                                    <div class="onlineEvent__missionTodo--item">
+                                        <div class="onlineEvent__missionTodo--itemName">Hello</div>
+                                    </div>
+                                    <div class="onlineEvent__missionTodo-count">0/10</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="onlineEvent__missionAward--wrapper">
+                            <div class="onlineEvent__missionAward--header">
+                                <div class="onlineEvent__missionDescript--header">phần thưởng:</div>
+                                <div class="onlineEvent__missionAward--btn">nhận</div>
+                            </div>
+                            <div class="onlineEvent__missionAward--list">
+                                <div class="onlineEvent__missionAward--item"></div>
+                                <div class="onlineEvent__missionAward--item"></div>
+                                <div class="onlineEvent__missionAward--item"></div>
+                                <div class="onlineEvent__missionAward--item"></div>
+                                <div class="onlineEvent__missionAward--item"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="onlineEvent__point--container animate__animated animate__zoomIn" style="display: none;">
+                <div class="onlineEvent__user--loginCount">Đã đăng nhập <span>[04]</span> ngày</div>
+                <div class="onlineEvent__progressbar--wrapper">
+                    <div class="onlineEvent__progressbar">
+                        <div class="onlineEvent__progressbar--inner"></div>
+                    </div>
+                    <div class="onlineEvent__case--wrapper">
+                        <div class="onlineEvent__case--item" data-point="50">
+                            <img src="./imgs/case/case1.png" alt="" class="case__img">
+                            <div class="onlineEvent__case--content">50 điểm</div>
+                        </div>
+                        <div class="onlineEvent__case--item" data-point="70">
+                            <img src="./imgs/case/case1.png" alt="" class="case__img">
+                            <div class="onlineEvent__case--content">70 điểm</div>
+                        </div>
+                        <div class="onlineEvent__case--item" data-point="100">
+                            <img src="./imgs/case/case2.png" alt="" class="case__img">
+                            <div class="onlineEvent__case--content">100 điểm</div>
+                        </div>
+                        <div class="onlineEvent__case--item" data-point="150">
+                            <img src="./imgs/case/case2.png" alt="" class="case__img">
+                            <div class="onlineEvent__case--content">150 điểm</div>
+                        </div>
+                        <div class="onlineEvent__case--item" data-point="200">
+                            <img src="./imgs/case/case3.png" alt="" class="case__img">
+                            <div class="onlineEvent__case--content">200 điểm</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="onlineEvent__event--list">
+                    <div class="onlineEvent__event--header">
+                        <div class="onlineEvent__event--headerItem">tên hoạt động</div>
+                        <div class="onlineEvent__event--headerItem">năng động</div>
+                    </div>
+                    <div class="onlineEvent__event--listWrapper">
+                        <div class="event__listWrapper">
+                            <div class="row">
+                                <div class="onlineEvent__event--listItem left">
+                                    <div class="onlineEvent__event--listItemContent">Điểm danh 7 ngày</div>
+                                </div>
+                                <div class="onlineEvent__event--listItem right">
+                                    <div class="onlineEvent__event--listItemPoint">+40</div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="onlineEvent__event--listItem left">
+                                    <div class="onlineEvent__event--listItemContent">Đào Đá</div>
+                                </div>
+                                <div class="onlineEvent__event--listItem right">
+                                    <div class="onlineEvent__event--listItemPoint">+40</div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="onlineEvent__event--listItem left">
+                                    <div class="onlineEvent__event--listItemContent">Cướp tạp hóa</div>
+                                </div>
+                                <div class="onlineEvent__event--listItem right">
+                                    <div class="onlineEvent__event--listItemPoint">+40</div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="onlineEvent__event--listItem left">
+                                    <div class="onlineEvent__event--listItemContent">Thanh trừng</div>
+                                </div>
+                                <div class="onlineEvent__event--listItem right">
+                                    <div class="onlineEvent__event--listItemPoint">+40</div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="onlineEvent__event--listItem left">
+                                    <div class="onlineEvent__event--listItemContent">Thanh trừng</div>
+                                </div>
+                                <div class="onlineEvent__event--listItem right">
+                                    <div class="onlineEvent__event--listItemPoint">+40</div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="openCase__overlay">
+            <div class="openCase__wrapper animate__animated">
+                <div class="openCase__header">
+                    <div class="openCase__header--content">chúc mừng bạn</div>
+                    <div class="openCase__header--subContent">nhận được</div>
+                </div>
+                <div class="openCase__name--content">Rương Năng Động - Level 2</div>
+                <img src="./imgs/case/case1.png" alt="" class="openCase__img">
+                <div class="awardItem__wrapper">
+                    <img src="./imgs/arrowLeft.png" alt="" class="arrow__icon">
+                    <div class="awardItem__list">
+                        <div class="awardItem__item normal">
+                            <img src="" alt="" class="awardItem__img">
+                        </div>
+                        <div class="awardItem__item normal">
+                            <img src="" alt="" class="awardItem__img">
+                        </div>
+                        <div class="awardItem__item rare">
+                            <img src="" alt="" class="awardItem__img">
+                        </div>
+                        <div class="awardItem__item normal">
+                            <img src="" alt="" class="awardItem__img">
+                        </div>
+                        <div class="awardItem__item normal">
+                            <img src="" alt="" class="awardItem__img">
+                        </div>
+                        <div class="awardItem__item epic">
+                            <img src="" alt="" class="awardItem__img">
+                        </div>
+                    </div>
+                    <img src="./imgs/arrowRight.png" alt="" class="arrow__icon">
+                </div>
+                <div class="openCase__Award--btn">nhận</div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js"
+    integrity="sha512-pumBsjNRGGqkPzKHndZMaAG+bir374sORyzM3uulLV14lN5LyykqNk8eEeUlUkB3U0M4FApyaHraT65ihJhDpQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./app.js"></script>
+</body>
+</html>

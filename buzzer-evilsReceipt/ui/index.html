@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Buzzer Evils Receipt</title>
+</head>
+<body>
+    <div id="container">
+        <div class="receipt__wrapper animate__animated animate__zoomIn">
+            <div class="receipt__header">menu hóa đơn</div>
+            <div class="receipt__action--wrapper">
+                <div class="receipt__item--action" id="hoaDonCaNhan"></div>
+                <div class="receipt__item--action" id="hoaDonToChuc"></div>
+                <div class="receipt__item--action" id="taoCaNhan"></div>
+            </div>
+        </div>
+        <div class="sendInvoices__wrapper animate__animated animate__zoomIn" style="display: none;">
+            <img src="./imgs/closeIcon.png" alt="" class="close__icon" id="close-sendInvoices">
+            <div class="sendInvoices__header">gửi hóa đơn</div>
+            <div class="sendInvoices__body">
+                <div class="sendInvoices__header--content">lspd</div>
+                <input type="text" name="itemText" id="itemText" placeholder="Vật phẩm">
+                <input type="number" name="priceText" id="priceText" placeholder="Giá phạt">
+                <input type="text" name="noteText" id="noteText" placeholder="Ghi chú">
+                <div class="sendInvoices__action--btn">
+                    <img src="./imgs/sendIcon.png" alt="">
+                    <div class="sendInvoices__action--content">gửi hóa đơn</div>
+                </div>
+            </div>
+        </div>
+        <div class="invoice__menu--wrapper animate__animated animate__zoomIn" style="display: none;" id="personal-invoice">
+            <img src="./imgs/closeIcon.png" alt="" class="close__icon" id="close-personalMenu">
+            <div class="invoice__menu--header" style="left: 6.85vw;">Hóa Đơn CÁ NHÂN</div>
+            <input type="text" class="search__input" id="searchPersonalInput" name="searchPersonalInput" placeholder="Tìm kiếm...">
+            <div class="invoice__menu--body">
+                <div class="invoice__menu--headerWrapper">
+                    <div class="invoice__menu--headerItem">hóa đơn #</div>
+                    <div class="invoice__menu--headerItem">tình trạng</div>
+                    <div class="invoice__menu--headerItem">người gửi</div>
+                    <div class="invoice__menu--headerItem">vật phẩm</div>
+                    <div class="invoice__menu--headerItem">số tiền</div>
+                    <div class="invoice__menu--headerItem">hành động</div>
+                </div>
+                <div class="invoice__menu--listWrapper" id="personal-list">
+                    <div class="invoice__menu--itemWrapper">
+                        <div class="invoice__menu--listItem listItem__content invoice-id" data-invoice-id="">241</div>
+                        <div class="invoice__menu--listItem" id="invoice-status">
+                            <div class="status__badge paid">
+                                <img src="./imgs/paid.png" alt="" class="status__badge--img">
+                                <div class="status__badge--content">đã thanh toán</div>
+                            </div>
+                        </div>
+                        <div class="invoice__menu--listItem listItem__content" id="invoice-sender">Cris Nguyen</div>
+                        <div class="invoice__menu--listItem listItem__content" id="invoice-note">Prohibited parking</div>
+                        <div class="invoice__menu--listItem listItem__content" id="invoice-amount">$500</div>
+                        <div class="invoice__menu--listItem">
+                            <div class="invoice__menu--listBtn" id="invoice-view">xem</div>
+                        </div>
+                    </div>
+                    <div class="invoice__menu--itemWrapper">
+                        <div class="invoice__menu--listItem listItem__content invoice-id" data-invoice-id="">241</div>
+                        <div class="invoice__menu--listItem" id="invoice-status">
+                            <div class="status__badge autopaid">
+                                <img src="./imgs/autopaid.png" alt="" class="status__badge--img">
+                                <div class="status__badge--content">tt tự động</div>
+                            </div>
+                        </div>
+                        <div class="invoice__menu--listItem listItem__content" id="invoice-receiver">Cris Nguyen</div>
+                        <div class="invoice__menu--listItem listItem__content" id="invoice-note">Prohibited parking</div>
+                        <div class="invoice__menu--listItem listItem__content" id="invoice-amount">$500</div>
+                        <div class="invoice__menu--listItem">
+                            <div class="invoice__menu--listBtn">xem</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="invoice__menu--wrapper animate__animated animate__zoomIn" style="display: none;" id="society-invoice">
+            <img src="./imgs/closeIcon.png" alt="" class="close__icon" id="close-invoiceMenu">
+            <div class="invoice__menu--header">Hóa Đơn LSPD</div>
+            <input type="text" class="search__input" id="searchSocietyInput" name="searchSocietyInput" placeholder="Tìm kiếm...">
+            <div class="invoice__menu--top">
+                <div class="invoice__menu--badge">
+                    <div class="invoice__menu--badge-header">tổng số hóa đơn</div>
+                    <div class="invoice__menu--badge-content" id="totalInvoices">5</div>
+                </div>
+                <div class="invoice__menu--badge">
+                    <div class="invoice__menu--badge-header">tổng thu nhập</div>
+                    <div class="invoice__menu--badge-content" id="totalIncome">$500</div>
+                </div>
+                <div class="invoice__menu--badge">
+                    <div class="invoice__menu--badge-header">hóa đơn chưa trả</div>
+                    <div class="invoice__menu--badge-content" id="unpaidInvoices">2</div>
+                </div>
+                <div class="invoice__menu--badge">
+                    <div class="invoice__menu--badge-header">thu nhập đang chờ</div>
+                    <div class="invoice__menu--badge-content" id="awaitedInvoices">$1.500</div>
+                </div>
+            </div>
+            <div class="invoice__menu--body">
+                <div class="invoice__menu--headerWrapper">
+                    <div class="invoice__menu--headerItem">hóa đơn #</div>
+                    <div class="invoice__menu--headerItem">tình trạng</div>
+                    <div class="invoice__menu--headerItem">người nhận</div>
+                    <div class="invoice__menu--headerItem">vật phẩm</div>
+                    <div class="invoice__menu--headerItem">số tiền</div>
+                    <div class="invoice__menu--headerItem">hành động</div>
+                </div>
+                <div class="invoice__menu--listWrapper" id="society-list">
+                    <!-- <div class="invoice__menu--itemWrapper">
+                        <div class="invoice__menu--listItem listItem__content invoice-id" data-invoice-id="241">241</div>
+                        <div class="invoice__menu--listItem" id="invoice-status">
+                            <div class="status__badge due">
+                                <img src="./imgs/due.png" alt="" class="status__badge--img">
+                                <div class="status__badge--content">đến hạn</div>
+                            </div>
+                        </div>
+                        <div class="invoice__menu--listItem listItem__content" id="invoice-receiver">Cris Nguyen</div>
+                        <div class="invoice__menu--listItem listItem__content" id="invoice-note">Prohibited parking</div>
+                        <div class="invoice__menu--listItem listItem__content" id="invoice-amount">$500</div>
+                        <div class="invoice__menu--listItem">
+                            <div class="invoice__menu--listBtn">xem</div>
+                        </div>
+                    </div> -->
+                    <div class="invoice__menu--itemWrapper">
+                        <div class="invoice__menu--listItem listItem__content invoice-id" data-invoice-id="">241</div>
+                        <div class="invoice__menu--listItem" id="invoice-status">
+                            <div class="status__badge paid">
+                                <img src="./imgs/paid.png" alt="" class="status__badge--img">
+                                <div class="status__badge--content">đã thanh toán</div>
+                            </div>
+                        </div>
+                        <div class="invoice__menu--listItem listItem__content" id="invoice-receiver">Cris Nguyen</div>
+                        <div class="invoice__menu--listItem listItem__content" id="invoice-note">Prohibited parking</div>
+                        <div class="invoice__menu--listItem listItem__content" id="invoice-amount">$500</div>
+                        <div class="invoice__menu--listItem">
+                            <div class="invoice__menu--listBtn" id="invoice-view">xem</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- <div class="invoice__modal--overlay" style="display: none;" id="showInvoiceModal">
+            <div class="invoice__modal--wrapper animate__animated animate__fadeInDown">
+                <img src="./imgs/closeIcon.png" alt="" class="close__icon" id="close-invoiceModal">
+                <div class="invoice__modal--header">
+                    <div class="invoice__modal--header-content">Invoice <span>#247</span></div>
+                    <div class="status__badge due">
+                        <img src="./imgs/due.png" alt="" class="status__badge--img">
+                        <div class="status__badge--content">đến hạn</div>
+                    </div>
+                </div>
+                <div class="invoice__modal--item">
+                    <div class="invoice__modal--sendContent">
+                        <div class="invoice__modal--sendContent-header">Đã gửi:</div>
+                        <div class="invoice__modal--sendContent-content">25/06/2023</div>
+                        <div class="invoice__modal--sendContent-content">10:56:14</div>
+                    </div>
+                    <div class="invoice__modal--sendContent">
+                        <div class="invoice__modal--sendContent-header">Hạn:</div>
+                        <div class="invoice__modal--sendContent-content">26/06/2023</div>
+                        <div class="invoice__modal--sendContent-content">10:56:14</div>
+                    </div>
+                    <div class="invoice__modal--sendContent">
+                        <div class="sendContent__wrapper">
+                            <div class="invoice__modal--sendContent-header">Từ:</div>
+                            <div class="invoice__modal--sendContent-content">Cris Nguyen</div>
+                        </div>
+                        <div class="sendContent__wrapper">
+                            <div class="invoice__modal--sendContent-header">Đến:</div>
+                            <div class="invoice__modal--sendContent-content">Thuan Huynh</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="split__bar"></div>
+                <div class="invoice__modal--item www">
+                    <div class="invoice__modal--priceContent">
+                        <div class="invoice__modal--priceContent-content" id="itemContent">Prohibited parking</div>
+                        <div class="invoice__modal--priceContent-content price" id="itemPrice">$500</div>
+                    </div>
+                    <div class="invoice__modal--priceContent">
+                        <div class="invoice__modal--priceContent-content">Tổng trước thuế</div>
+                        <div class="invoice__modal--priceContent-content price" id="itemSubTotal">$500</div>
+                    </div>
+                    <div class="invoice__modal--priceContent">
+                        <div class="priceContent__wrapper">
+                            <div class="invoice__modal--priceContent-content">VAT</div>
+                            <div class="invoice__modal--priceContent-content vat">(10%)</div>
+                        </div>
+                        <div class="invoice__modal--priceContent-content price" id="itemVat">$500</div>
+                    </div>
+                </div>
+                <div class="split__bar xxx"></div>
+                <div class="invoice__total--item">
+                    <div class="invoice__total--content">Tổng cộng</div>
+                    <div class="invoice__total--content" id="totalAmount">$1500</div>
+                </div>
+                <div class="invoice__modal--action pay__action" style="display: none;">
+                    <div class="invoice__modal--payContent">thanh toán</div>
+                    <div class="invoice__modal--payContent" id="payAmount">$1500</div>
+                </div>
+                <div class="invoice__modal--action delete__invoice" style="display: none;">hủy hóa đơn</div>
+                <div class="invoice__modal--action paid__invoice" style="display: none;">
+                    <div class="invoice__modal--paidContent">
+                        <div class="invoice__modal--paidContent-header">đã thanh toán:</div>
+                        <div class="invoice__modal--paidContent-content" id="paidDate">26/06/2023</div>
+                        <div class="invoice__modal--paidContent-content" id="paidTime">10:56:14</div>
+                    </div>
+                </div>
+                <div class="invoice__modal--action cancel__invoice" style="display: none;">đã hủy hóa đơn</div>
+                <div class="invoice__modal--noteWrapper">
+                    <div class="invoice__modal--noteHeader">Ghi chú:</div>
+                    <div class="invoice__modal--noteContent" id="invoiceNote">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</div>
+                </div>
+            </div>
+        </div> -->
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js" integrity="sha512-pumBsjNRGGqkPzKHndZMaAG+bir374sORyzM3uulLV14lN5LyykqNk8eEeUlUkB3U0M4FApyaHraT65ihJhDpQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Buzzer Online Event</title>
+</head>
+
+<body>
+    <div id="container">
+        <img class="prop1" src="./imgs/person1.png" alt="">
+        <img class="prop2" src="./imgs/person2.png" alt="">
+        <div class="wrapper">
+            <!-- animate__animated animate__backInDown -->
+            <div class="wrapper__inner">
+                <div class="header">
+                    <button class="btn__navbar b-menu-btn tab-links" data-opendiv="dailyMission" id="defaultOpen">
+                        <img src="./imgs/prop.png" alt="" class="prop3 prop3-first">
+                        <p>hoạt động ngày</p>
+                        <img src="./imgs/prop.png" alt="" class="prop3 prop3-first">
+                    </button>
+                    <button class="btn__navbar b-menu-btn tab-links" data-opendiv="dailyCheck">
+                        <img src="./imgs/prop.png" alt="" class="prop3 prop3-second">
+                        <p>điểm danh ngày</p>
+                        <img src="./imgs/prop.png" alt="" class="prop3 prop3-second">
+                    </button>
+                </div>
+                <div id="dailyMission" class="wrapper__child bz-menu daily__page--mission">
+                    <div class="wrapper__child--left">
+                        <div class="wrapper__child--left-top">
+                            <img src="./imgs/bottomBorder.png" alt="" class="bottom__border">
+                            <div class="wrapper__child--left-list">
+                                <div class="row">
+                                    <div class="wrapper__mission--event-item">
+                                        <div class="wrapper__child--left-item done">
+                                            <div class="wrapper__daily--event-badge">
+                                                <img src="./imgs/icons/daoda.png" alt="" class="icon__badge">
+                                            </div>
+                                            <h2>đào đá</h2>
+                                            <p class="wrapper__mission--count">Số Lần:
+                                                <span>10</span>/<span>10</span></p>
+                                            <button class="wrapper__mission-btn done">
+                                                <p>hoàn thành</p>
+                                            </button>
+                                        </div>
+                                        <div class="wrapper__mission--detail">
+                                            <p>Bạn cần phải làm đủ <span class="mission__current">0</span><span
+                                                    class="mission__max">/1000</span> <span
+                                                    class="mission__name">gỗ</span> để hoàn thành nhiệm vụ này.</p>
+                                        </div>
+                                    </div>
+                                    <div class="wrapper__mission--event-item">
+                                        <div class="wrapper__child--left-item in__progress">
+                                            <div class="wrapper__daily--event-badge">
+                                                <img src="./imgs/icons/tieuphu.png" alt="" class="icon__badge">
+                                            </div>
+                                            <h2>tiều phu</h2>
+                                            <p class="wrapper__mission--count">Số Lần:
+                                                <span>05</span>/<span>09</span></p>
+                                            <button class="wrapper__mission-btn in__progress">
+                                                <p>đang làm</p>
+                                            </button>
+                                        </div>
+                                        <div class="wrapper__mission--detail">
+                                            <p>Bạn cần phải làm đủ <span class="mission__current">0</span><span
+                                                    class="mission__max">/1000</span> <span
+                                                    class="mission__name">gỗ</span> để hoàn thành nhiệm vụ này.</p>
+                                        </div>
+                                    </div>
+                                    <div class="wrapper__mission--event-item">
+                                        <div class="wrapper__child--left-item in__progress">
+                                            <div class="wrapper__daily--event-badge">
+                                                <img src="./imgs/icons/cuoptaphoa.png" alt="" class="icon__badge">
+                                            </div>
+                                            <h2>cướp tạp hóa</h2>
+                                            <p class="wrapper__mission--count">Số Lần:
+                                                <span>03</span>/<span>07</span></p>
+                                            <button class="wrapper__mission-btn in__progress">
+                                                <p>đang làm</p>
+                                            </button>
+                                        </div>
+                                        <div class="wrapper__mission--detail">
+                                            <p>Bạn cần phải làm đủ <span class="mission__current">0</span><span
+                                                    class="mission__max">/1000</span> <span
+                                                    class="mission__name">gỗ</span> để hoàn thành nhiệm vụ này.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="wrapper__mission--event-item">
+                                        <div class="wrapper__child--left-item">
+                                            <div class="wrapper__daily--event-badge">
+                                                <img src="./imgs/icons/haicam.png" alt="" class="icon__badge">
+                                            </div>
+                                            <h2>làm vườn cam</h2>
+                                            <p class="wrapper__mission--count">Số Lần:
+                                                <span>00</span>/<span>00</span></p>
+                                            <button class="wrapper__mission-btn">
+                                                <p>thực hiện</p>
+                                            </button>
+                                        </div>
+                                        <div class="wrapper__mission--detail">
+                                            <p>Bạn cần phải làm đủ <span class="mission__current">0</span><span
+                                                    class="mission__max">/1000</span> <span
+                                                    class="mission__name">gỗ</span> để hoàn thành nhiệm vụ này.</p>
+                                        </div>
+                                    </div>
+                                    <div class="wrapper__mission--event-item">
+                                        <div class="wrapper__child--left-item">
+                                            <div class="wrapper__daily--event-badge">
+                                                <img src="./imgs/icons/lamnho.png" alt="" class="icon__badge">
+                                            </div>
+                                            <h2>tiều phu</h2>
+                                            <p class="wrapper__mission--count">Số Lần:
+                                                <span>00</span>/<span>00</span></p>
+                                            <button class="wrapper__mission-btn">
+                                                <p>thực hiện</p>
+                                            </button>
+                                        </div>
+                                        <div class="wrapper__mission--detail">
+                                            <p>Bạn cần phải làm đủ <span class="mission__current">0</span><span
+                                                    class="mission__max">/1000</span> <span
+                                                    class="mission__name">gỗ</span> để hoàn thành nhiệm vụ này.</p>
+                                        </div>
+                                    </div>
+                                    <div class="wrapper__mission--event-item">
+                                        <div class="wrapper__child--left-item">
+                                            <div class="wrapper__daily--event-badge">
+                                                <img src="./imgs/icons/lamga.png" alt="" class="icon__badge">
+                                            </div>
+                                            <h2>làm gà</h2>
+                                            <p class="wrapper__mission--count">Số Lần:
+                                                <span>00</span>/<span>00</span></p>
+                                            <button class="wrapper__mission-btn">
+                                                <p>thực hiện</p>
+                                            </button>
+                                        </div>
+                                        <div class="wrapper__mission--detail">
+                                            <p>Bạn cần phải làm đủ <span class="mission__current">0</span><span
+                                                    class="mission__max">/1000</span> <span
+                                                    class="mission__name">gỗ</span> để hoàn thành nhiệm vụ này.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="wrapper__mission--event-item">
+                                        <div class="wrapper__child--left-item">
+                                            <div class="wrapper__daily--event-badge">
+                                                <img src="./imgs/icons/cansa.png" alt="" class="icon__badge">
+                                            </div>
+                                            <h2>hái cần xa</h2>
+                                            <p class="wrapper__mission--count">Số Lần:
+                                                <span>00</span>/<span>00</span></p>
+                                            <button class="wrapper__mission-btn">
+                                                <p>thực hiện</p>
+                                            </button>
+                                        </div>
+                                        <div class="wrapper__mission--detail">
+                                            <p>Bạn cần phải làm đủ <span class="mission__current">0</span><span
+                                                    class="mission__max">/1000</span> <span
+                                                    class="mission__name">gỗ</span> để hoàn thành nhiệm vụ này.</p>
+                                        </div>
+                                    </div>
+                                    <div class="wrapper__mission--event-item">
+                                        <div class="wrapper__child--left-item">
+                                            <div class="wrapper__daily--event-badge">
+                                                <img src="./imgs/icons/daukhi.png" alt="" class="icon__badge">
+                                            </div>
+                                            <h2>dầu khí</h2>
+                                            <p class="wrapper__mission--count">Số Lần:
+                                                <span>00</span>/<span>00</span></p>
+                                            <button class="wrapper__mission-btn">
+                                                <p>thực hiện</p>
+                                            </button>
+                                        </div>
+                                        <div class="wrapper__mission--detail">
+                                            <p>Bạn cần phải làm đủ <span class="mission__current">0</span><span
+                                                    class="mission__max">/1000</span> <span
+                                                    class="mission__name">gỗ</span> để hoàn thành nhiệm vụ này.</p>
+                                        </div>
+                                    </div>
+                                    <div class="wrapper__mission--event-item">
+                                        <div class="wrapper__child--left-item">
+                                            <div class="wrapper__daily--event-badge">
+                                                <img src="./imgs/icons/detvai.png" alt="" class="icon__badge">
+                                            </div>
+                                            <h2>dệt vải</h2>
+                                            <p class="wrapper__mission--count">Số Lần:
+                                                <span>00</span>/<span>00</span></p>
+                                            <button class="wrapper__mission-btn">
+                                                <p>thực hiện</p>
+                                            </button>
+                                        </div>
+                                        <div class="wrapper__mission--detail">
+                                            <p>Bạn cần phải làm đủ <span class="mission__current">0</span><span
+                                                    class="mission__max">/1000</span> <span
+                                                    class="mission__name">gỗ</span> để hoàn thành nhiệm vụ này.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="wrapper__child--left-bottom">
+                            <h2>
+                                <img src="./imgs/prop.png" alt="" class="prop3">
+                                <p>phần thưởng</p>
+                                <img src="./imgs/prop.png" alt="" class="prop3">
+                            </h2>
+                            <div class="wrapper__child--award-list">
+                                <div class="wrapper__child--award-item">
+                                    <img src="" alt="">
+                                </div>
+                                <div class="wrapper__child--award-item">
+                                    <img src="" alt="">
+                                </div>
+                                <div class="wrapper__child--award-item">
+                                    <img src="" alt="">
+                                </div>
+                                <div class="wrapper__child--award-item">
+                                    <img src="" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="wrapper__daily--event">
+                        <img src="./imgs/bottomBorder.png" alt="" class="bottom__border">
+                        <h2 class="wrapper__daily--event-header">
+                            <img src="./imgs/prop.png" alt="" class="prop3">
+                            <p>hoạt động hạn giờ</p>
+                            <img src="./imgs/prop.png" alt="" class="prop3">
+                        </h2>
+                        <div class="wrapper__daily--event-list">
+                            <div class="wrapper__daily--event-item done">
+                                <div class="wrapper__daily--event-badge">
+                                    <img src="./imgs/icons/gun.png" alt="" class="icon__badge">
+                                </div>
+                                <div class="wrapper__daily--event--content">
+                                    <h2>thanh trừng</h2>
+                                    <p class="wrapper__daily--event-time">Thời gian: 20:20 - 21:30</p>
+                                    <button class="wrapper__daily--event-action done">
+                                        <p>kết thúc</p>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="wrapper__daily--event-item">
+                                <div class="wrapper__daily--event-badge">
+                                    <img src="./imgs/icons/chiemdong.png" alt="" class="icon__badge">
+                                </div>
+                                <div class="wrapper__daily--event--content">
+                                    <h2>chiếm đóng</h2>
+                                    <p class="wrapper__daily--event-time">Thời gian: 20:20 - 21:30</p>
+                                    <button class="wrapper__daily--event-action">
+                                        <p>tham gia</p>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="wrapper__daily--event-item">
+                                <div class="wrapper__daily--event-badge">
+                                    <img src="./imgs/icons/daugia.png" alt="" class="icon__badge">
+                                </div>
+                                <div class="wrapper__daily--event--content">
+                                    <h2>đấu giá</h2>
+                                    <p class="wrapper__daily--event-time">Thời gian: 20:20 - 21:30</p>
+                                    <button class="wrapper__daily--event-action">
+                                        <p>tham gia</p>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="wrapper__daily--event-item done">
+                                <div class="wrapper__daily--event-badge">
+                                    <img src="./imgs/icons/gun.png" alt="" class="icon__badge">
+                                </div>
+                                <div class="wrapper__daily--event--content">
+                                    <h2>thanh trừng</h2>
+                                    <p class="wrapper__daily--event-time">Thời gian: 20:20 - 21:30</p>
+                                    <button class="wrapper__daily--event-action done">
+                                        <p>kết thúc</p>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="wrapper__daily--event-item">
+                                <div class="wrapper__daily--event-badge">
+                                    <img src="./imgs/icons/chiemdong.png" alt="" class="icon__badge">
+                                </div>
+                                <div class="wrapper__daily--event--content">
+                                    <h2>chiếm đóng</h2>
+                                    <p class="wrapper__daily--event-time">Thời gian: 20:20 - 21:30</p>
+                                    <button class="wrapper__daily--event-action">
+                                        <p>tham gia</p>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="wrapper__daily--event-item">
+                                <div class="wrapper__daily--event-badge">
+                                    <img src="./imgs/icons/daugia.png" alt="" class="icon__badge">
+                                </div>
+                                <div class="wrapper__daily--event--content">
+                                    <h2>đấu giá</h2>
+                                    <p class="wrapper__daily--event-time">Thời gian: 20:20 - 21:30</p>
+                                    <button class="wrapper__daily--event-action">
+                                        <p>tham gia</p>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="dailyCheck" class="wrapper__child bz-menu daily__page--check">
+                    <div class="dailyCheck__header">
+                        <div class="dailyCheck__header--left">
+                            <h2 class="dailyCheck__header--month">tháng 3</h2>
+                            <p class="dailyCheck__header--content">Từ <span id="dailyCheck__content--from">01/03</span> đến <span id="dailyCheck__content--to">01/04</span> đăng
+                                nhập mỗi ngày để nhận quà</p>
+                        </div>
+                        <div class="dailyCheck__header--right">
+                            <p class="dailyCheck__header--content">Đã đăng nhập <span>[04]</span> ngày</p>
+                        </div>
+                    </div>
+                    <div class="dailyCheck__menu">
+                        <div class="dailyCheck__wrapper--left">
+                            <div class="dailyCheck__col" id="dailyCheck-monday">
+                                <div class="dailyCheck__header--badge">
+                                    <h2>t2</h2>
+                                </div>
+                                <div class="dailyCheck__check--container">
+                                    <!-- nho add them cai done vao dailyCheck__item de hien thi cai item da check -->
+                                    <div class="dailyCheck__item done" id="ngay1">
+                                        <img src="" alt="" class="icon__daily">
+                                        <!-- <div class="check__box"></div> -->
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay8">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay15">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay22">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay29">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dailyCheck__col" id="dailyCheck-tuesday">
+                                <div class="dailyCheck__header--badge">
+                                    <h2>t3</h2>
+                                </div>
+                                <div class="dailyCheck__check--container">
+                                    <div class="dailyCheck__item" id="ngay2">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay9">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay16">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay23">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay30">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dailyCheck__col" id="dailyCheck-wednesday">
+                                <div class="dailyCheck__header--badge">
+                                    <h2>t4</h2>
+                                </div>
+                                <div class="dailyCheck__check--container">
+                                    <div class="dailyCheck__item" id="ngay3">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay10">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay17">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay24">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dailyCheck__col" id="dailyCheck-thursday">
+                                <div class="dailyCheck__header--badge">
+                                    <h2>t5</h2>
+                                </div>
+                                <div class="dailyCheck__check--container">
+                                    <div class="dailyCheck__item" id="ngay4">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay11">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay18">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay25">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dailyCheck__col" id="dailyCheck-friday">
+                                <div class="dailyCheck__header--badge">
+                                    <h2>t6</h2>
+                                </div>
+                                <div class="dailyCheck__check--container">
+                                    <div class="dailyCheck__item" id="ngay5">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay12">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay19">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay26">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dailyCheck__col" id="dailyCheck-saturday">
+                                <div class="dailyCheck__header--badge">
+                                    <h2>t7</h2>
+                                </div>
+                                <div class="dailyCheck__check--container">
+                                    <div class="dailyCheck__item" id="ngay6">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay13">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay20">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay27">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dailyCheck__col" id="dailyCheck-sunday">
+                                <div class="dailyCheck__header--badge">
+                                    <h2>cn</h2>
+                                </div>
+                                <div class="dailyCheck__check--container">
+                                    <div class="dailyCheck__item" id="ngay7">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay14">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay21">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                    <div class="dailyCheck__item" id="ngay28">
+                                        <img src="" alt="" class="icon__daily">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dailyCheck__wrapper--right">
+                            <h2 class="wrapper__daily--event-header">
+                                <img src="./imgs/prop.png" alt="" class="prop3">
+                                <p>thưởng online</p>
+                                <img src="./imgs/prop.png" alt="" class="prop3">
+                            </h2>
+                            <div class="dailyCheck__list">
+                                <div class="dailyCheck__list--item done">
+                                    <div class="dailyCheck__list--item-badge">
+                                        <img src="" alt="" class="icon__online">
+                                    </div>
+                                    <div class="dailyCheck__list--item-content">
+                                        <h2>30 phút</h2>
+                                        <button class="dailyCheck__list--item-action done">
+                                            <p>đã nhận</p>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="dailyCheck__list--item in__progress">
+                                    <div class="dailyCheck__list--item-badge">
+                                        <img src="" alt="" class="icon__online">
+                                    </div>
+                                    <div class="dailyCheck__list--item-content">
+                                        <h2>60 phút</h2>
+                                        <button class="dailyCheck__list--item-action in__progress">
+                                            <p>nhận</p>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="dailyCheck__list--item in__progress">
+                                    <div class="dailyCheck__list--item-badge">
+                                        <img src="" alt="" class="icon__online">
+                                    </div>
+                                    <div class="dailyCheck__list--item-content">
+                                        <h2>90 phút</h2>
+                                        <button class="dailyCheck__list--item-action in__progress">
+                                            <p>nhận</p>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="dailyCheck__list--item">
+                                    <div class="dailyCheck__list--item-badge">
+                                        <img src="" alt="" class="icon__online">
+                                    </div>
+                                    <div class="dailyCheck__list--item-content">
+                                        <h2>120 phút</h2>
+                                        <button class="dailyCheck__list--item-action">
+                                            <p>chưa đủ</p>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="dailyCheck__list--item">
+                                    <div class="dailyCheck__list--item-badge">
+                                        <img src="" alt="" class="icon__online">
+                                    </div>
+                                    <div class="dailyCheck__list--item-content">
+                                        <h2>180 phút</h2>
+                                        <button class="dailyCheck__list--item-action">
+                                            <p>chưa đủ</p>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js"
+        integrity="sha512-pumBsjNRGGqkPzKHndZMaAG+bir374sORyzM3uulLV14lN5LyykqNk8eEeUlUkB3U0M4FApyaHraT65ihJhDpQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./app.js"></script>
+</body>
+
+</html>

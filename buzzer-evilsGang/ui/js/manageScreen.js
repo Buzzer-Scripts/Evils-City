@@ -1,0 +1,25 @@
+const $gangLoadingWrapper = $('#gang-loadingWrapper');
+const $gangInfoWrapper = $('#gang-infoWrapper');
+const $gangListWrapper = $('#gang-listWrapper');
+const $gangCreateModal = $('#gangCreate-modal');
+const $gangUpgradeContainer = $('#gang-upgradeWrapper');
+const $gangAwardDaily = $('#gang-awardDaily');
+const $teamAction = $('#team-actionWrapper');
+const $gangRequestContainer = $('#gang-requestWrapper');
+const $editFieldContainer = $('#gang-editWrapper');
+const $gangInviteContainer = $('#gang-inviteWrapper');
+const $gangManageContainer = $('#gang-manageWrapper');
+const $gangMenuContainer = $('#gang-menuWrapper');
+
+$gangLoadingWrapper.hide();
+$gangListWrapper.hide();
+$gangInfoWrapper.hide();
+$gangCreateModal.hide();
+$gangUpgradeContainer.hide();
+$gangAwardDaily.hide();
+$teamAction.hide();
+$gangRequestContainer.hide();
+$editFieldContainer.hide();
+$gangInviteContainer.hide();
+$gangManageContainer.hide();
+$gangMenuContainer.hide();
